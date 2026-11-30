@@ -1,20 +1,7 @@
 {
-  "updated_at": "2026-11-29T16:41:23.525089+00:00",
-  "count": 42,
+  "updated_at": "2026-11-30T20:45:48.004013+00:00",
+  "count": 41,
   "competitions": [
-    {
-      "title": "Rework by xFigura",
-      "org": "competitions.archi",
-      "type": "conceito",
-      "deadline": "29/11/2026",
-      "registration": "29/11/2026",
-      "prize": "15000",
-      "location": "Online",
-      "lang": "English",
-      "url": "https://competitions.archi/competition/rework-by-xfigura/",
-      "desc": "to enter, Open worldwide Every building deserves a second life. Design one. Rework is the inaugural xFigura competition. The greenest building is often the one already standing. Pick an existing building anywhere in the ",
-      "source": "competitions.archi"
-    },
     {
       "title": "Call for nominations: Dia al-Azzawi Prize for Public Art 2026",
       "org": "competitions.archi",
