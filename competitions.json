@@ -1,59 +1,7 @@
 {
-  "updated_at": "2026-11-30T20:45:48.004013+00:00",
-  "count": 41,
+  "updated_at": "2026-12-02T05:20:14.160368+00:00",
+  "count": 39,
   "competitions": [
-    {
-      "title": "Call for nominations: Dia al-Azzawi Prize for Public Art 2026",
-      "org": "competitions.archi",
-      "type": "conceito",
-      "deadline": "30/11/2026",
-      "registration": "30/11/2026",
-      "prize": "Ver site",
-      "location": "All",
-      "lang": "English",
-      "url": "https://competitions.archi/competition/call-for-nominations-dia-al-azzawi-prize-for-public-art-2026/",
-      "desc": "Call for nominations: Dia al-Azzawi Prize for Public Art 2026 The Dia Azzawi Prize for Public Art seeks transformative permanent and temporary projects of all types, ranging from murals, sculptures, monuments, installati",
-      "source": "competitions.archi"
-    },
-    {
-      "title": "Call for nominations: The Middle Eastern Architectural Personality of the Year – The Mohamed Makiya Prize for Architectu",
-      "org": "competitions.archi",
-      "type": "conceito",
-      "deadline": "30/11/2026",
-      "registration": "30/11/2026",
-      "prize": "Ver site",
-      "location": "All",
-      "lang": "English",
-      "url": "https://competitions.archi/competition/call-for-nominations-the-middle-eastern-architectural-personality-of-the-year-the-mohamed-makiya-prize-for-architecture-2026/",
-      "desc": "The Mohamed Makiya Prize is open to individuals and organisations that promoted, encouraged, campaigned, or influenced directly or indirectly the advancement of architecture in the Middle East. The prize focuses on recen",
-      "source": "competitions.archi"
-    },
-    {
-      "title": "CPDI AFRICA 2026 INTERNATIONAL DESIGN COMPETITION!",
-      "org": "competitions.archi",
-      "type": "conceito",
-      "deadline": "30/11/2026",
-      "registration": "30/11/2026",
-      "prize": "$9,000 (Total in Prizes)",
-      "location": "Not specified",
-      "lang": "English",
-      "url": "https://competitions.archi/competition/cpdi-africa-2026-international-design-competition/",
-      "desc": "The CPDI Africa 2026 International Design Competition A global call to develop new architectural languages for Africa and the Diaspora that celebrate modern ethnic identities in the built environment. The competition aim",
-      "source": "competitions.archi"
-    },
-    {
-      "title": "Vancouver Tall Challenge",
-      "org": "competitions.archi",
-      "type": "conceito",
-      "deadline": "30/11/2026",
-      "registration": "29/10/2026",
-      "prize": "$15,000 CAD",
-      "location": "Vancouver",
-      "lang": "English",
-      "url": "https://competitions.archi/competition/vancouver-tall-challenge/",
-      "desc": "Vancouver is recognized around the world for its unique balance between urban density, livability, and nature. Framed by mountains and the Pacific coastline, the city has developed a distinct approach to city-building th",
-      "source": "competitions.archi"
-    },
     {
       "title": "Call For Ideas: Micro Living 2026 Architecture Competition",
       "org": "competitions.archi",
@@ -533,6 +481,32 @@
       "lang": "English",
       "url": "https://competitions.archi/competition/the-oak-moon-pavilion/",
       "desc": "Some places are defined not by what is built, but by what is already there. The Oak Moon Pavilion invites participants to create an architectural intervention that celebrates the quiet dialogue between landscape, movemen",
+      "source": "competitions.archi"
+    },
+    {
+      "title": "2027 Skyscraper Competition",
+      "org": "competitions.archi",
+      "type": "estudantil",
+      "deadline": "09/03/2027",
+      "registration": "23/02/2027",
+      "prize": "$8,000 USD",
+      "location": "Concept",
+      "lang": "English",
+      "url": "https://competitions.archi/competition/2027-skyscraper-competition/",
+      "desc": "eVolo Magazine is pleased to invite architects, students, engineers, designers, and artists from around the world to participate in the 2027 Skyscraper Competition. Established in 2006, the annual eVolo Skyscraper Compet",
+      "source": "competitions.archi"
+    },
+    {
+      "title": "Architectural competition for the design and supervision of the construction of the project “Limassol Arts Centre”",
+      "org": "competitions.archi",
+      "type": "conceito",
+      "deadline": "22/03/2027",
+      "registration": "22/03/2027",
+      "prize": "€265.000 in total",
+      "location": "Cyprus",
+      "lang": "English",
+      "url": "https://competitions.archi/competition/architectural-competition-for-the-design-and-supervision-of-the-construction-of-the-project-limassol-arts-centre/",
+      "desc": "The competition aims to create a contemporary, flexible, and sustainable cultural facility (“Limassol Arts Centre”) as a strategic pillar of the Limassol Cultural Strategy 2024–2034.  The objective is to create a contemp",
       "source": "competitions.archi"
     }
   ]
