@@ -1,33 +1,7 @@
 {
-  "updated_at": "2026-12-03T09:45:42.858257+00:00",
+  "updated_at": "2026-12-04T16:37:27.858555+00:00",
   "count": 39,
   "competitions": [
-    {
-      "title": "Call For Ideas: Micro Living 2026 Architecture Competition",
-      "org": "competitions.archi",
-      "type": "conceito",
-      "deadline": "03/12/2026",
-      "registration": "06/11/2026",
-      "prize": "USD 10000",
-      "location": "Concept",
-      "lang": "English",
-      "url": "https://competitions.archi/competition/call-for-ideas-micro-living-2026-architecture-competition/",
-      "desc": "for All Marking a decade of pioneering global design discourse, Volume Zero is proud to announce the launch of its 29th international architecture competition: Micro Living 2026. This landmark edition marks a significant",
-      "source": "competitions.archi"
-    },
-    {
-      "title": "Call For Ideas: Unbox 2026 Architecture Competition",
-      "org": "competitions.archi",
-      "type": "conceito",
-      "deadline": "03/12/2026",
-      "registration": "06/11/2026",
-      "prize": "USD 10000",
-      "location": "Concept",
-      "lang": "English",
-      "url": "https://competitions.archi/competition/call-for-ideas-unbox-2026-architecture-competition/",
-      "desc": "for All As Volume Zero celebrates a decade of shaping global architectural discourse, we are proud to introduce our 30th international architecture competition THE UNBOX 2026: a call to rethink the “DNA” of our shared en",
-      "source": "competitions.archi"
-    },
     {
       "title": "THE CIVIC KIOSK Competition",
       "org": "competitions.archi",
@@ -507,6 +481,32 @@
       "lang": "English",
       "url": "https://competitions.archi/competition/architectural-competition-for-the-design-and-supervision-of-the-construction-of-the-project-limassol-arts-centre/",
       "desc": "The competition aims to create a contemporary, flexible, and sustainable cultural facility (“Limassol Arts Centre”) as a strategic pillar of the Limassol Cultural Strategy 2024–2034.  The objective is to create a contemp",
+      "source": "competitions.archi"
+    },
+    {
+      "title": "Tap Design Award",
+      "org": "competitions.archi",
+      "type": "conceito",
+      "deadline": "23/03/2027",
+      "registration": "23/03/2027",
+      "prize": "10000",
+      "location": "online",
+      "lang": "english",
+      "url": "https://competitions.archi/competition/tap-design-award/",
+      "desc": "Tap Design Award A leading company in the production and distribution of taps and Desall invite you to design a new customisable collection of bathroom taps for the contract sector. The proposed solution shall combine pr",
+      "source": "competitions.archi"
+    },
+    {
+      "title": "BRUGNERA FUTURA Competition",
+      "org": "competitions.archi",
+      "type": "conceito",
+      "deadline": "26/03/2027",
+      "registration": "26/03/2027",
+      "prize": "30.000 €",
+      "location": "Italy",
+      "lang": "English",
+      "url": "https://competitions.archi/competition/brugnera-futura-competition/",
+      "desc": "Terraviva launches BRUGNERA FUTURA, a new international competition structured in 2 Phases that challenges participants to transform a former industrial site into a vibrant new urban district shaped by  architecture, lan",
       "source": "competitions.archi"
     }
   ]
