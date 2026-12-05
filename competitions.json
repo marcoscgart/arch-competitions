@@ -1,20 +1,7 @@
 {
-  "updated_at": "2026-12-04T16:37:27.858555+00:00",
-  "count": 39,
+  "updated_at": "2026-12-05T16:46:30.836094+00:00",
+  "count": 38,
   "competitions": [
-    {
-      "title": "THE CIVIC KIOSK Competition",
-      "org": "competitions.archi",
-      "type": "conceito",
-      "deadline": "04/12/2026",
-      "registration": "04/12/2026",
-      "prize": "8,000 $",
-      "location": "Concept",
-      "lang": "English",
-      "url": "https://competitions.archi/competition/the-civic-kiosk-competition/",
-      "desc": "Terraviva launches THE CIVIC KIOSK, a new international architecture competition that invites participants to redesign the traditional kiosk, redefining its function, appearance and relationship with public space. Prizes",
-      "source": "competitions.archi"
-    },
     {
       "title": "2027 Seoul International Garden Show – International Show Garden Design Competition",
       "org": "competitions.archi",
