@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-07T21:20:31.970034+00:00",
-  "count": 38,
+  "updated_at": "2026-12-08T19:59:00.602171+00:00",
+  "count": 40,
   "competitions": [
     {
       "title": "2027 Seoul International Garden Show – International Show Garden Design Competition",
@@ -289,6 +289,19 @@
       "source": "competitions.archi"
     },
     {
+      "title": "Desert Oasis Pavilion (AlUla, Saudi Arabia)",
+      "org": "competitions.archi",
+      "type": "estudantil",
+      "deadline": "31/01/2027",
+      "registration": "26/01/2027",
+      "prize": "1 Winner & 4 Runners Up",
+      "location": "AlUla, Saudi Arabia",
+      "lang": "English",
+      "url": "https://competitions.archi/competition/desert-oasis-pavilion-alula-saudi-arabia/",
+      "desc": "For All ArchiCurate invites architects, designers, and students worldwide to design a microclimatic sanctuary in the hyper-arid landscape of AlUla, Saudi Arabia. The Desert Oasis Pavilion competition challenges participa",
+      "source": "competitions.archi"
+    },
+    {
       "title": "International Competition for a New Academic Wing of 18. Comprehensive School “William Gladstone” – Sofia, Bulgaria",
       "org": "competitions.archi",
       "type": "conceito",
@@ -299,6 +312,19 @@
       "lang": "English or Bulgarian",
       "url": "https://competitions.archi/competition/international-competition-for-a-new-academic-wing-of-18-comprehensive-school-william-gladstone-sofia-bulgaria/",
       "desc": "On October 5, an open international architectural competition is officially announced, with the goal of developing a concept design for a new academic wing at 18 Comprehensive School “William Gladstone” – one of the olde",
+      "source": "competitions.archi"
+    },
+    {
+      "title": "From AI to Matter – International Online Masterclass with Aldo Sollazzo (LAMÁQUINA)",
+      "org": "competitions.archi",
+      "type": "conceito",
+      "deadline": "04/02/2027",
+      "registration": "25/01/2027",
+      "prize": "Ver site",
+      "location": "Online · fabrication at LAMÁQUINA, Barcelona, Spain",
+      "lang": "English",
+      "url": "https://competitions.archi/competition/from-ai-to-matter-international-online-masterclass-with-aldo-sollazzo-lamaquina/",
+      "desc": "From AI to Matter is an international online masterclass by Phoenix Global Education and LAMÁQUINA (Barcelona), led by Dr Aldo Sollazzo, founder and CEO of LAMÁQUINA. Teams design an AI-driven façade, moving from AI-assi",
       "source": "competitions.archi"
     },
     {
@@ -367,6 +393,32 @@
       "source": "competitions.archi"
     },
     {
+      "title": "CPDI Africa 2026 Global Design Competition",
+      "org": "competitions.archi",
+      "type": "conceito",
+      "deadline": "15/02/2027",
+      "registration": "14/02/2027",
+      "prize": "$9,000 in Total",
+      "location": "Not restricted",
+      "lang": "English",
+      "url": "https://competitions.archi/competition/cpdi-africa-2026-global-design-competition/",
+      "desc": "to all interested participants Creating New Design Languages Through Competition The CPDI Africa 2026 International Design Competition invites designers from around the world to imagine new architectural languages for Af",
+      "source": "competitions.archi"
+    },
+    {
+      "title": "Dark Sky Pavilion. International Architecture Competition",
+      "org": "competitions.archi",
+      "type": "estudantil",
+      "deadline": "15/02/2027",
+      "registration": "31/01/2027",
+      "prize": "US $ 67.00",
+      "location": "Cataviña, Baja California, Mexico",
+      "lang": "Spanish",
+      "url": "https://competitions.archi/competition/dark-sky-pavilion-international-architecture-competition/",
+      "desc": "to any architect or architecture student A nocturnal pavilion will be created in the Baja California desert, dedicated to the contemplation of the night sky and conceived as a sensory experience that allows visitors to r",
+      "source": "competitions.archi"
+    },
+    {
       "title": "Amazon River Dwellers",
       "org": "competitions.archi",
       "type": "conceito",
@@ -432,6 +484,19 @@
       "source": "competitions.archi"
     },
     {
+      "title": "The Bath in the Lake Competition",
+      "org": "competitions.archi",
+      "type": "conceito",
+      "deadline": "28/02/2027",
+      "registration": "28/02/2027",
+      "prize": "7.000€",
+      "location": "International",
+      "lang": "English",
+      "url": "https://competitions.archi/competition/the-bath-in-the-lake-competition/",
+      "desc": "Call, Ideas Competition THE BATH IN THE LAKE competition is a Madeby initiative created to recognise architectural proposals that explore the relationship between landscape, water and architecture by taking the bathroom ",
+      "source": "competitions.archi"
+    },
+    {
       "title": "The Oak Moon Pavilion",
       "org": "competitions.archi",
       "type": "conceito",
@@ -455,45 +520,6 @@
       "lang": "English",
       "url": "https://competitions.archi/competition/2027-skyscraper-competition/",
       "desc": "eVolo Magazine is pleased to invite architects, students, engineers, designers, and artists from around the world to participate in the 2027 Skyscraper Competition. Established in 2006, the annual eVolo Skyscraper Compet",
-      "source": "competitions.archi"
-    },
-    {
-      "title": "Architectural competition for the design and supervision of the construction of the project “Limassol Arts Centre”",
-      "org": "competitions.archi",
-      "type": "conceito",
-      "deadline": "22/03/2027",
-      "registration": "22/03/2027",
-      "prize": "€265.000 in total",
-      "location": "Cyprus",
-      "lang": "English",
-      "url": "https://competitions.archi/competition/architectural-competition-for-the-design-and-supervision-of-the-construction-of-the-project-limassol-arts-centre/",
-      "desc": "The competition aims to create a contemporary, flexible, and sustainable cultural facility (“Limassol Arts Centre”) as a strategic pillar of the Limassol Cultural Strategy 2024–2034.  The objective is to create a contemp",
-      "source": "competitions.archi"
-    },
-    {
-      "title": "Tap Design Award",
-      "org": "competitions.archi",
-      "type": "conceito",
-      "deadline": "23/03/2027",
-      "registration": "23/03/2027",
-      "prize": "10000",
-      "location": "online",
-      "lang": "english",
-      "url": "https://competitions.archi/competition/tap-design-award/",
-      "desc": "Tap Design Award A leading company in the production and distribution of taps and Desall invite you to design a new customisable collection of bathroom taps for the contract sector. The proposed solution shall combine pr",
-      "source": "competitions.archi"
-    },
-    {
-      "title": "BRUGNERA FUTURA Competition",
-      "org": "competitions.archi",
-      "type": "conceito",
-      "deadline": "26/03/2027",
-      "registration": "26/03/2027",
-      "prize": "30.000 €",
-      "location": "Italy",
-      "lang": "English",
-      "url": "https://competitions.archi/competition/brugnera-futura-competition/",
-      "desc": "Terraviva launches BRUGNERA FUTURA, a new international competition structured in 2 Phases that challenges participants to transform a former industrial site into a vibrant new urban district shaped by  architecture, lan",
       "source": "competitions.archi"
     }
   ]
