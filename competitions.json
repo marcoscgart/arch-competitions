@@ -1,20 +1,7 @@
 {
-  "updated_at": "2026-12-09T23:01:52.760965+00:00",
+  "updated_at": "2026-12-11T01:01:08.569565+00:00",
   "count": 40,
   "competitions": [
-    {
-      "title": "2027 Seoul International Garden Show – International Show Garden Design Competition",
-      "org": "competitions.archi",
-      "type": "conceito",
-      "deadline": "09/12/2026",
-      "registration": "10/11/2026",
-      "prize": ".",
-      "location": "Seoul, South Korea",
-      "lang": "English",
-      "url": "https://competitions.archi/competition/2027-seoul-international-garden-show-international-show-garden-design-competition/",
-      "desc": "Landscape Design Competition The Seoul Metropolitan Government invites garden designers, landscape architects, and creative professionals from around the world to participate in the 2027 Seoul International Garden Show –",
-      "source": "competitions.archi"
-    },
     {
       "title": "Rural Housing II",
       "org": "competitions.archi",
@@ -202,7 +189,7 @@
       "org": "competitions.archi",
       "type": "estudantil",
       "deadline": "10/01/2027",
-      "registration": "30/11/2026",
+      "registration": "31/12/2026",
       "prize": "USD 2,500 total prize pool",
       "location": "International (online)",
       "lang": "English",
@@ -299,6 +286,19 @@
       "lang": "English",
       "url": "https://competitions.archi/competition/desert-oasis-pavilion-alula-saudi-arabia/",
       "desc": "For All ArchiCurate invites architects, designers, and students worldwide to design a microclimatic sanctuary in the hyper-arid landscape of AlUla, Saudi Arabia. The Desert Oasis Pavilion competition challenges participa",
+      "source": "competitions.archi"
+    },
+    {
+      "title": "M Designs Collections Furniture Design Competition 2026–27",
+      "org": "competitions.archi",
+      "type": "conceito",
+      "deadline": "31/01/2027",
+      "registration": "31/01/2027",
+      "prize": "7250",
+      "location": "World Wide",
+      "lang": "English",
+      "url": "https://competitions.archi/competition/m-designs-collections-furniture-design-competition-2026-27/",
+      "desc": "Free M Designs Collections, a furniture and interiors showroom in Redwood City, California, is looking for original furniture designs for the home. You can enter in one of three categories: Living Room, Dining Room or Be",
       "source": "competitions.archi"
     },
     {
