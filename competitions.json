@@ -1,20 +1,7 @@
 {
-  "updated_at": "2026-12-12T23:38:59.631858+00:00",
+  "updated_at": "2026-12-13T23:26:52.757779+00:00",
   "count": 39,
   "competitions": [
-    {
-      "title": "Better Design Award (BDA) 2026",
-      "org": "competitions.archi",
-      "type": "conceito",
-      "deadline": "12/12/2026",
-      "registration": "12/12/2026",
-      "prize": "4,100,000 CNY (approximately 545,900 Euro)",
-      "location": "online",
-      "lang": "english",
-      "url": "https://competitions.archi/competition/better-design-award-bda-2026/",
-      "desc": "Better Design Award (BDA) 2026 BDA is an international design competition now in its second edition. This award, promoted by the Shenzhen Industrial Design Profession Association, recognizes projects and companies that s",
-      "source": "competitions.archi"
-    },
     {
       "title": "CartesianForms: Reimagined Architecture",
       "org": "competitions.archi",
@@ -507,6 +494,19 @@
       "lang": "English",
       "url": "https://competitions.archi/competition/2027-skyscraper-competition/",
       "desc": "eVolo Magazine is pleased to invite architects, students, engineers, designers, and artists from around the world to participate in the 2027 Skyscraper Competition. Established in 2006, the annual eVolo Skyscraper Compet",
+      "source": "competitions.archi"
+    },
+    {
+      "title": "Architectural competition for the design and supervision of the construction of the project “Limassol Arts Centre”",
+      "org": "competitions.archi",
+      "type": "conceito",
+      "deadline": "22/03/2027",
+      "registration": "22/03/2027",
+      "prize": "€265.000 in total",
+      "location": "Cyprus",
+      "lang": "English",
+      "url": "https://competitions.archi/competition/architectural-competition-for-the-design-and-supervision-of-the-construction-of-the-project-limassol-arts-centre/",
+      "desc": "The competition aims to create a contemporary, flexible, and sustainable cultural facility (“Limassol Arts Centre”) as a strategic pillar of the Limassol Cultural Strategy 2024–2034.  The objective is to create a contemp",
       "source": "competitions.archi"
     }
   ]
