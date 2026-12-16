@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T04:24:39.790680+00:00",
+  "updated_at": "2026-12-16T03:25:38.371332+00:00",
   "count": 39,
   "competitions": [
     {
@@ -445,6 +445,19 @@
       "source": "competitions.archi"
     },
     {
+      "title": "Riverside Community Library (Porto, Portugal)",
+      "org": "competitions.archi",
+      "type": "estudantil",
+      "deadline": "28/02/2027",
+      "registration": "23/02/2027",
+      "prize": "Ver site",
+      "location": "Porto, Portugal",
+      "lang": "English",
+      "url": "https://competitions.archi/competition/riverside-community-library-porto-portugal/",
+      "desc": "ideas competition (students welcome) ArchiCurate invites architects, landscape architects, urban designers, interior designers and students worldwide to design the Riverside Community Library on the Douro riverfront in P",
+      "source": "competitions.archi"
+    },
+    {
       "title": "The Oak Moon Pavilion",
       "org": "competitions.archi",
       "type": "conceito",
@@ -455,6 +468,19 @@
       "lang": "English",
       "url": "https://competitions.archi/competition/the-oak-moon-pavilion/",
       "desc": "Some places are defined not by what is built, but by what is already there. The Oak Moon Pavilion invites participants to create an architectural intervention that celebrates the quiet dialogue between landscape, movemen",
+      "source": "competitions.archi"
+    },
+    {
+      "title": "International 3D art challenge: Thought and Memory",
+      "org": "competitions.archi",
+      "type": "conceito",
+      "deadline": "01/03/2027",
+      "registration": "01/03/2027",
+      "prize": "€1,000 cash prize, V-Ray and Corona licenses, and more.",
+      "location": "Online / Digital submission",
+      "lang": "English",
+      "url": "https://competitions.archi/competition/international-3d-art-challenge-thought-and-memory/",
+      "desc": "to enter The challenge In Norse mythology, every morning Odin sent two ravens out into the world: Huginn, Thought, and Muninn, Memory. In the evening they returned to perch on his shoulders and whisper what they had seen",
       "source": "competitions.archi"
     },
     {
@@ -481,32 +507,6 @@
       "lang": "English",
       "url": "https://competitions.archi/competition/architectural-competition-for-the-design-and-supervision-of-the-construction-of-the-project-limassol-arts-centre/",
       "desc": "The competition aims to create a contemporary, flexible, and sustainable cultural facility (“Limassol Arts Centre”) as a strategic pillar of the Limassol Cultural Strategy 2024–2034.  The objective is to create a contemp",
-      "source": "competitions.archi"
-    },
-    {
-      "title": "Tap Design Award",
-      "org": "competitions.archi",
-      "type": "conceito",
-      "deadline": "23/03/2027",
-      "registration": "23/03/2027",
-      "prize": "10000",
-      "location": "online",
-      "lang": "english",
-      "url": "https://competitions.archi/competition/tap-design-award/",
-      "desc": "Tap Design Award A leading company in the production and distribution of taps and Desall invite you to design a new customisable collection of bathroom taps for the contract sector. The proposed solution shall combine pr",
-      "source": "competitions.archi"
-    },
-    {
-      "title": "BRUGNERA FUTURA Competition",
-      "org": "competitions.archi",
-      "type": "conceito",
-      "deadline": "26/03/2027",
-      "registration": "26/03/2027",
-      "prize": "30.000 €",
-      "location": "Italy",
-      "lang": "English",
-      "url": "https://competitions.archi/competition/brugnera-futura-competition/",
-      "desc": "Terraviva launches BRUGNERA FUTURA, a new international competition structured in 2 Phases that challenges participants to transform a former industrial site into a vibrant new urban district shaped by  architecture, lan",
       "source": "competitions.archi"
     }
   ]
