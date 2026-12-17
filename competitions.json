@@ -1,20 +1,7 @@
 {
-  "updated_at": "2026-12-16T18:37:20.662523+00:00",
-  "count": 39,
+  "updated_at": "2026-12-17T14:50:16.435887+00:00",
+  "count": 40,
   "competitions": [
-    {
-      "title": "House of Poetry",
-      "org": "competitions.archi",
-      "type": "conceito",
-      "deadline": "16/12/2026",
-      "registration": "13/12/2026",
-      "prize": "15,000 €",
-      "location": "the house of poet Dino Campana",
-      "lang": "English",
-      "url": "https://competitions.archi/competition/house-of-poetry/",
-      "desc": "In the peaceful silence of the Tuscan-Romagnol Apennines, where knobby chestnut branches intertwine towards the sky while streams and waterfalls wind across the ground, a small cluster of houses emerges from a quiet hill",
-      "source": "competitions.archi"
-    },
     {
       "title": "Architecture International Contest: Cappadocia Oasis",
       "org": "competitions.archi",
@@ -507,6 +494,32 @@
       "lang": "English",
       "url": "https://competitions.archi/competition/architectural-competition-for-the-design-and-supervision-of-the-construction-of-the-project-limassol-arts-centre/",
       "desc": "The competition aims to create a contemporary, flexible, and sustainable cultural facility (“Limassol Arts Centre”) as a strategic pillar of the Limassol Cultural Strategy 2024–2034.  The objective is to create a contemp",
+      "source": "competitions.archi"
+    },
+    {
+      "title": "Tap Design Award",
+      "org": "competitions.archi",
+      "type": "conceito",
+      "deadline": "23/03/2027",
+      "registration": "23/03/2027",
+      "prize": "10000",
+      "location": "online",
+      "lang": "english",
+      "url": "https://competitions.archi/competition/tap-design-award/",
+      "desc": "Tap Design Award A leading company in the production and distribution of taps and Desall invite you to design a new customisable collection of bathroom taps for the contract sector. The proposed solution shall combine pr",
+      "source": "competitions.archi"
+    },
+    {
+      "title": "BRUGNERA FUTURA Competition",
+      "org": "competitions.archi",
+      "type": "conceito",
+      "deadline": "26/03/2027",
+      "registration": "26/03/2027",
+      "prize": "30.000 €",
+      "location": "Italy",
+      "lang": "English",
+      "url": "https://competitions.archi/competition/brugnera-futura-competition/",
+      "desc": "Terraviva launches BRUGNERA FUTURA, a new international competition structured in 2 Phases that challenges participants to transform a former industrial site into a vibrant new urban district shaped by  architecture, lan",
       "source": "competitions.archi"
     }
   ]
