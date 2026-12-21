@@ -1,7 +1,20 @@
 {
-  "updated_at": "2026-12-20T14:01:25.928393+00:00",
+  "updated_at": "2026-12-21T17:30:44.534471+00:00",
   "count": 40,
   "competitions": [
+    {
+      "title": "NOT.YET – Open Call for Contributions",
+      "org": "competitions.archi",
+      "type": "conceito",
+      "deadline": "21/12/2026",
+      "registration": "27/03/2027",
+      "prize": "Publication in the digital archive and its social media channels",
+      "location": "Sofia, Bulgaria",
+      "lang": "English",
+      "url": "https://competitions.archi/competition/not-yet-open-call-for-contributions/",
+      "desc": "Open Call - Free Participation, Open to Everyone NOT.YET – A Collective Archive of Disappearing Architecture NOT.YET is an independent experimental research initiative established by Drawing Phenomena, documenting endang",
+      "source": "competitions.archi"
+    },
     {
       "title": "Architecture International Contest: Cappadocia Oasis",
       "org": "competitions.archi",
@@ -104,6 +117,19 @@
       "lang": "English",
       "url": "https://competitions.archi/competition/the-architects-chair-6-stockholm-furniture-fair-edition/",
       "desc": "Introducing the sixth Architect’s Chair competition, an exciting opportunity for architects and designers to showcase their creativity, versatility, and design vision through the creation of a signature piece of furnitur",
+      "source": "competitions.archi"
+    },
+    {
+      "title": "Laboratorio de Creación Lumínica 2027 — LIGHT.LAB (virtual residency, in Spanish)",
+      "org": "competitions.archi",
+      "type": "conceito",
+      "deadline": "07/01/2027",
+      "registration": "07/01/2027",
+      "prize": "Ver site",
+      "location": "Online / virtual",
+      "lang": "Spanish",
+      "url": "https://competitions.archi/competition/laboratorio-de-creacion-luminica-2027-light-lab-virtual-residency-in-spanish/",
+      "desc": "call Virtual residency in Spanish with a fee — please note this is not a free competition and there are no prizes. Organizer: LIGHT.LAB, research and education initiative of Sophya Acosta Lighting Design Studio (Barcelon",
       "source": "competitions.archi"
     },
     {
@@ -494,32 +520,6 @@
       "lang": "English",
       "url": "https://competitions.archi/competition/architectural-competition-for-the-design-and-supervision-of-the-construction-of-the-project-limassol-arts-centre/",
       "desc": "The competition aims to create a contemporary, flexible, and sustainable cultural facility (“Limassol Arts Centre”) as a strategic pillar of the Limassol Cultural Strategy 2024–2034.  The objective is to create a contemp",
-      "source": "competitions.archi"
-    },
-    {
-      "title": "Tap Design Award",
-      "org": "competitions.archi",
-      "type": "conceito",
-      "deadline": "23/03/2027",
-      "registration": "23/03/2027",
-      "prize": "10000",
-      "location": "online",
-      "lang": "english",
-      "url": "https://competitions.archi/competition/tap-design-award/",
-      "desc": "Tap Design Award A leading company in the production and distribution of taps and Desall invite you to design a new customisable collection of bathroom taps for the contract sector. The proposed solution shall combine pr",
-      "source": "competitions.archi"
-    },
-    {
-      "title": "BRUGNERA FUTURA Competition",
-      "org": "competitions.archi",
-      "type": "conceito",
-      "deadline": "26/03/2027",
-      "registration": "26/03/2027",
-      "prize": "30.000 €",
-      "location": "Italy",
-      "lang": "English",
-      "url": "https://competitions.archi/competition/brugnera-futura-competition/",
-      "desc": "Terraviva launches BRUGNERA FUTURA, a new international competition structured in 2 Phases that challenges participants to transform a former industrial site into a vibrant new urban district shaped by  architecture, lan",
       "source": "competitions.archi"
     }
   ]
