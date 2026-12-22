@@ -1,20 +1,7 @@
 {
-  "updated_at": "2026-12-21T17:30:44.534471+00:00",
+  "updated_at": "2026-12-22T15:31:01.949861+00:00",
   "count": 40,
   "competitions": [
-    {
-      "title": "NOT.YET – Open Call for Contributions",
-      "org": "competitions.archi",
-      "type": "conceito",
-      "deadline": "21/12/2026",
-      "registration": "27/03/2027",
-      "prize": "Publication in the digital archive and its social media channels",
-      "location": "Sofia, Bulgaria",
-      "lang": "English",
-      "url": "https://competitions.archi/competition/not-yet-open-call-for-contributions/",
-      "desc": "Open Call - Free Participation, Open to Everyone NOT.YET – A Collective Archive of Disappearing Architecture NOT.YET is an independent experimental research initiative established by Drawing Phenomena, documenting endang",
-      "source": "competitions.archi"
-    },
     {
       "title": "Architecture International Contest: Cappadocia Oasis",
       "org": "competitions.archi",
@@ -406,6 +393,19 @@
       "source": "competitions.archi"
     },
     {
+      "title": "OBJECT, Rethinking the Everyday – International Design Competition",
+      "org": "competitions.archi",
+      "type": "estudantil",
+      "deadline": "20/02/2027",
+      "registration": "20/02/2027",
+      "prize": "Ver site",
+      "location": "Concept",
+      "lang": "English",
+      "url": "https://competitions.archi/competition/object-rethinking-the-everyday-international-design-competition/",
+      "desc": "OBJECT invites architects, designers, students and makers to rethink an everyday object through computational design. How could the things we use every day respond better to changing human needs? Participants choose one ",
+      "source": "competitions.archi"
+    },
+    {
       "title": "Museum of Emotions #9",
       "org": "competitions.archi",
       "type": "conceito",
@@ -416,6 +416,19 @@
       "lang": "English",
       "url": "https://competitions.archi/competition/museum-of-emotions-9/",
       "desc": "It may not be your first instinct when entering a building to consider how it makes you feel, but architecture has always had a significant impact on emotions. Different spaces are designed to evoke different feelings in",
+      "source": "competitions.archi"
+    },
+    {
+      "title": "After Dark: Lighting Better Journeys from Street to Seat",
+      "org": "competitions.archi",
+      "type": "conceito",
+      "deadline": "24/02/2027",
+      "registration": "16/02/2027",
+      "prize": "£25,000",
+      "location": "London",
+      "lang": "English",
+      "url": "https://competitions.archi/competition/after-dark-lighting-better-journeys-from-street-to-seat/",
+      "desc": "Ideas Network Rail, working in partnership with the Royal Institute of British Architects (RIBA), together with the Society of Light and Lighting (SLL), a division of the Chartered Institution of Building Services Engine",
       "source": "competitions.archi"
     },
     {
@@ -507,19 +520,6 @@
       "lang": "English",
       "url": "https://competitions.archi/competition/2027-skyscraper-competition/",
       "desc": "eVolo Magazine is pleased to invite architects, students, engineers, designers, and artists from around the world to participate in the 2027 Skyscraper Competition. Established in 2006, the annual eVolo Skyscraper Compet",
-      "source": "competitions.archi"
-    },
-    {
-      "title": "Architectural competition for the design and supervision of the construction of the project “Limassol Arts Centre”",
-      "org": "competitions.archi",
-      "type": "conceito",
-      "deadline": "22/03/2027",
-      "registration": "22/03/2027",
-      "prize": "€265.000 in total",
-      "location": "Cyprus",
-      "lang": "English",
-      "url": "https://competitions.archi/competition/architectural-competition-for-the-design-and-supervision-of-the-construction-of-the-project-limassol-arts-centre/",
-      "desc": "The competition aims to create a contemporary, flexible, and sustainable cultural facility (“Limassol Arts Centre”) as a strategic pillar of the Limassol Cultural Strategy 2024–2034.  The objective is to create a contemp",
       "source": "competitions.archi"
     }
   ]
