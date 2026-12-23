@@ -1,33 +1,7 @@
 {
-  "updated_at": "2026-12-22T15:31:01.949861+00:00",
+  "updated_at": "2026-12-23T15:27:48.631884+00:00",
   "count": 40,
   "competitions": [
-    {
-      "title": "Architecture International Contest: Cappadocia Oasis",
-      "org": "competitions.archi",
-      "type": "estudantil",
-      "deadline": "22/12/2026",
-      "registration": "09/12/2026",
-      "prize": "US $ 68.00",
-      "location": "Red Valley, Cappadocia, Türkiye",
-      "lang": "English",
-      "url": "https://competitions.archi/competition/architecture-international-contest-cappadocia-oasis/",
-      "desc": "to any architect or architecture student A teahouse experience will be created in Cappadocia that connects visitors to the landscape through relaxation, gastronomy, and contemplation. Cappadocia Oasis is envisioned as a ",
-      "source": "competitions.archi"
-    },
-    {
-      "title": "Saint-Gobain Transparence 21.0",
-      "org": "competitions.archi",
-      "type": "estudantil",
-      "deadline": "22/12/2026",
-      "registration": "15/12/2026",
-      "prize": "Win from ₹7 lakh worth of prizes",
-      "location": "India",
-      "lang": "English",
-      "url": "https://competitions.archi/competition/saint-gobain-transparence-21-0/",
-      "desc": "Register for FREE today for one of India’s Largest Student Design Competitions: Saint-Gobain Transparence 21.0! Win from ₹7 lakh worth of prizes and gain national recognition for your design! Competition Theme: Future Wo",
-      "source": "competitions.archi"
-    },
     {
       "title": "Community Workshop Pavilion — Architecture Competition",
       "org": "competitions.archi",
@@ -520,6 +494,32 @@
       "lang": "English",
       "url": "https://competitions.archi/competition/2027-skyscraper-competition/",
       "desc": "eVolo Magazine is pleased to invite architects, students, engineers, designers, and artists from around the world to participate in the 2027 Skyscraper Competition. Established in 2006, the annual eVolo Skyscraper Compet",
+      "source": "competitions.archi"
+    },
+    {
+      "title": "Architectural competition for the design and supervision of the construction of the project “Limassol Arts Centre”",
+      "org": "competitions.archi",
+      "type": "conceito",
+      "deadline": "22/03/2027",
+      "registration": "22/03/2027",
+      "prize": "€265.000 in total",
+      "location": "Cyprus",
+      "lang": "English",
+      "url": "https://competitions.archi/competition/architectural-competition-for-the-design-and-supervision-of-the-construction-of-the-project-limassol-arts-centre/",
+      "desc": "The competition aims to create a contemporary, flexible, and sustainable cultural facility (“Limassol Arts Centre”) as a strategic pillar of the Limassol Cultural Strategy 2024–2034.  The objective is to create a contemp",
+      "source": "competitions.archi"
+    },
+    {
+      "title": "Tap Design Award",
+      "org": "competitions.archi",
+      "type": "conceito",
+      "deadline": "23/03/2027",
+      "registration": "23/03/2027",
+      "prize": "10000",
+      "location": "online",
+      "lang": "english",
+      "url": "https://competitions.archi/competition/tap-design-award/",
+      "desc": "Tap Design Award A leading company in the production and distribution of taps and Desall invite you to design a new customisable collection of bathroom taps for the contract sector. The proposed solution shall combine pr",
       "source": "competitions.archi"
     }
   ]
