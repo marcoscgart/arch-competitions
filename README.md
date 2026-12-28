@@ -7,8 +7,9 @@ Painel de concursos internacionais de Arquitetura e Archviz, atualizado automati
 ```
 GitHub Actions (todo dia às 08:00 UTC)
     └─ scripts/scraper.py
-         ├─ Raspa competitions.archi
-         ├─ Raspa Buildner
+         ├─ Raspa competitions.archi e Buildner
+         ├─ Faz merge preservando encerrados e links de resultados
+         ├─ Busca links de premiados para editais encerrados
          └─ Salva competitions.json
               └─ index.html lê o JSON e renderiza o painel
 ```
@@ -38,14 +39,20 @@ Edite `competitions.json` e adicione um objeto no array `competitions`:
   "type": "archviz",
   "deadline": "DD/MM/YYYY",
   "registration": "DD/MM/YYYY",
+  "opens_on": "DD/MM/YYYY",
   "prize": "€5,000",
   "location": "Concept",
   "lang": "English",
   "url": "https://...",
+  "results_url": "https://...",
   "desc": "Descrição curta do concurso.",
   "source": "manual"
 }
 ```
+
+**Campos opcionais:**
+- `opens_on`: para editais previstos que ainda não abriram inscrição; exibe o card no estado **"Previsto"** (antes dos encerrados, sem ficar cinza).
+- `results_url`: quando preenchido em um concurso encerrado (ou detectado automaticamente pelo scraper), exibe o botão em vermelho **"Ver premiados"** direto no card e no modal de detalhes.
 
 **Tipos válidos:** `archviz` · `conceito` · `estudantil` · `open`
 

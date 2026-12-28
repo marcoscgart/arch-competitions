@@ -2,293 +2,2574 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Concursos de Arquitetura & Archviz</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Arch Competitions — Concursos Internacionais</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23273969'/%3E%3Cpath d='M20 46V26a12 12 0 0 1 24 0v20' fill='none' stroke='%23ffffff' stroke-width='4.5' stroke-linecap='round'/%3E%3Cpath d='M16 46h32' stroke='%23d8e8f8' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-  <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
 
+  <style>
+    /* ── Payno (Orbix Studio) Design Tokens ── */
     :root {
-      --bg: #f8f7f4;
+      --font-sans: "Helvetica Neue", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --font-serif: "Instrument Serif", Georgia, "Times New Roman", serif;
+
+      /* Core Brand Navy & Ice Palette */
+      --navy-900: #273969;
+      --navy-950: #1b284d;
+      --navy-800: #405881;
+      --navy-600: #6178a0;
+      --ice-blue: #d8e8f8;
+      --ice-sky: #eaf3fc;
+      --mist-gray: #edf1f4;
+      --mist-border: rgba(39, 57, 105, 0.08);
+
+      /* Surfaces & Text */
+      --bg: #f8f9fa;
       --surface: #ffffff;
-      --border: #e4e2db;
-      --text: #1a1a18;
-      --muted: #7a7870;
-      --accent: #2563eb;
-      --accent-bg: #eff6ff;
-      --success: #16a34a;
-      --success-bg: #f0fdf4;
-      --warning: #b45309;
-      --warning-bg: #fffbeb;
+      --surface-muted: #f3f6fa;
+      --surface-elevated: #ffffff;
+      --text: #1b263b;
+      --text-strong: #273969;
+      --text-secondary: #5c677d;
+      --text-tertiary: #8490a6;
+      --border: rgba(39, 57, 105, 0.08);
+      --border-subtle: rgba(39, 57, 105, 0.05);
+
+      /* Semantic Status Pills */
+      --success: #1f9d55;
+      --success-bg: #e6f6ec;
+      --warning: #c26a0a;
+      --warning-bg: #fef3dc;
       --danger: #dc2626;
-      --danger-bg: #fef2f2;
-      --pro: #7c3aed;
-      --pro-bg: #f5f3ff;
-      --radius: 10px;
+      --danger-bg: #feecec;
+      --purple: #5b4cc4;
+      --purple-bg: #efedfc;
+      --info: #2d66b8;
+      --info-bg: #e8f1fd;
+
+      /* Frosted Gradients & Shadows */
+      --hero-card-gradient: linear-gradient(135deg, #344a75 0%, #58729e 42%, #b8cbe3 78%, #f4f8fc 100%);
+      --spotlight-gradient: linear-gradient(145deg, #273969 0%, #405881 58%, #5e78a6 100%);
+      --shadow-ambient: 0 8px 24px rgba(30, 46, 92, 0.045), 0 1px 3px rgba(30, 46, 92, 0.025);
+      --shadow-hover: 0 16px 36px rgba(30, 46, 92, 0.085), 0 4px 12px rgba(30, 46, 92, 0.04);
+      --shadow-modal: 0 28px 68px rgba(18, 29, 61, 0.24), 0 8px 24px rgba(18, 29, 61, 0.1);
+
+      --ease-spring: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-press: cubic-bezier(0.2, 0, 0, 1);
+
+      --radius-sm: 12px;
+      --radius-md: 16px;
+      --radius-lg: 22px;
+      --radius-xl: 26px;
+      --radius-full: 9999px;
+      --rail-width: 72px;
+    }
+
+    [data-theme="dark"] {
+      --navy-900: #e8eefc;
+      --navy-950: #f5f8ff;
+      --navy-800: #5b7ab3;
+      --navy-600: #89a2cf;
+      --ice-blue: #1a2642;
+      --ice-sky: #162038;
+      --mist-gray: #1c263b;
+      --mist-border: rgba(216, 232, 248, 0.1);
+
+      --bg: #0c1220;
+      --surface: #131c30;
+      --surface-muted: #18233b;
+      --surface-elevated: #1b2844;
+      --text: #eef2fa;
+      --text-strong: #ffffff;
+      --text-secondary: #9aa7c0;
+      --text-tertiary: #6c7a96;
+      --border: rgba(216, 232, 248, 0.09);
+      --border-subtle: rgba(216, 232, 248, 0.05);
+
+      --success: #4ade80;
+      --success-bg: rgba(31, 157, 85, 0.18);
+      --warning: #fbbf24;
+      --warning-bg: rgba(217, 119, 6, 0.18);
+      --danger: #f87171;
+      --danger-bg: rgba(220, 38, 38, 0.2);
+      --purple: #a78bfa;
+      --purple-bg: rgba(91, 76, 196, 0.22);
+      --info: #60a5fa;
+      --info-bg: rgba(45, 102, 184, 0.22);
+
+      --hero-card-gradient: linear-gradient(135deg, #1b2a4a 0%, #2a3f6b 48%, #3c5485 100%);
+      --spotlight-gradient: linear-gradient(145deg, #162340 0%, #273969 65%, #374f8a 100%);
+      --shadow-ambient: 0 10px 28px rgba(0, 0, 0, 0.32);
+      --shadow-hover: 0 18px 42px rgba(0, 0, 0, 0.45);
+      --shadow-modal: 0 32px 80px rgba(0, 0, 0, 0.65);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    html {
+      scroll-behavior: smooth;
     }
 
     body {
-      font-family: 'Inter', sans-serif;
-      background: var(--bg);
+      font-family: var(--font-sans);
+      background-color: var(--bg);
       color: var(--text);
       min-height: 100vh;
+      line-height: 1.48;
+      letter-spacing: -0.01em;
+      transition: background-color 0.35s var(--ease-spring), color 0.35s var(--ease-spring);
+      overflow-x: hidden;
     }
 
-    /* ── Layout ── */
-    .page { max-width: 1100px; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+    /* ── Atmospheric Payno Canvas (Ice Aura + Faint Geometric Arc Watermark) ── */
+    .ambient-canvas {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      overflow: hidden;
+      background: var(--bg);
+    }
 
-    /* ── Header ── */
-    .header { margin-bottom: 2rem; }
-    .header h1 { font-size: 22px; font-weight: 600; margin-bottom: 4px; }
-    .header p  { font-size: 13px; color: var(--muted); }
-    .updated   { font-size: 12px; color: var(--muted); margin-top: 6px; }
+    .aura-top-left {
+      position: absolute;
+      top: -180px;
+      left: -120px;
+      width: 720px;
+      height: 620px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(164, 198, 236, 0.48) 0%, rgba(216, 232, 248, 0.18) 45%, rgba(248, 249, 250, 0) 72%);
+      filter: blur(50px);
+    }
 
-    /* ── Search + filters ── */
-    .controls { display: flex; flex-direction: column; gap: 10px; margin-bottom: 1.25rem; }
-    .search-wrap { position: relative; }
-    .search-wrap svg { position: absolute; left: 11px; top: 50%; transform: translateY(-50%); color: var(--muted); pointer-events: none; }
+    .aura-top-right {
+      position: absolute;
+      top: -120px;
+      right: -100px;
+      width: 620px;
+      height: 540px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(64, 88, 129, 0.14) 0%, rgba(216, 232, 248, 0.12) 48%, transparent 74%);
+      filter: blur(60px);
+    }
+
+    [data-theme="dark"] .aura-top-left {
+      background: radial-gradient(circle, rgba(64, 88, 129, 0.32) 0%, rgba(39, 57, 105, 0.12) 48%, transparent 75%);
+    }
+
+    [data-theme="dark"] .aura-top-right {
+      background: radial-gradient(circle, rgba(94, 120, 166, 0.18) 0%, transparent 72%);
+    }
+
+    .watermark-arc {
+      position: absolute;
+      top: -220px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 1180px;
+      height: 1180px;
+      border-radius: 50%;
+      border: 1.5px solid rgba(39, 57, 105, 0.045);
+      box-shadow: inset 0 0 0 120px rgba(39, 57, 105, 0.012);
+    }
+
+    [data-theme="dark"] .watermark-arc {
+      border-color: rgba(216, 232, 248, 0.045);
+      box-shadow: inset 0 0 0 120px rgba(216, 232, 248, 0.01);
+    }
+
+    /* ── App Shell (Payno Slim Icon Rail + Main Workspace) ── */
+    .app-shell {
+      display: flex;
+      min-height: 100vh;
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 18px 24px 56px;
+      gap: 22px;
+    }
+
+    /* ── Left Slim Icon Rail ── */
+    .side-rail {
+      position: sticky;
+      top: 18px;
+      height: calc(100vh - 36px);
+      width: var(--rail-width);
+      flex-shrink: 0;
+      background: rgba(255, 255, 255, 0.78);
+      backdrop-filter: blur(18px) saturate(160%);
+      -webkit-backdrop-filter: blur(18px) saturate(160%);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-xl);
+      box-shadow: var(--shadow-ambient);
+      padding: 16px 10px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      z-index: 40;
+    }
+
+    [data-theme="dark"] .side-rail {
+      background: rgba(19, 28, 48, 0.82);
+    }
+
+    .rail-brand {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: #273969;
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 24px;
+      line-height: 1;
+      text-decoration: none;
+      box-shadow: 0 6px 16px rgba(39, 57, 105, 0.25);
+      transition: transform 0.15s var(--ease-press);
+    }
+
+    .rail-brand:active { transform: scale(0.94); }
+
+    .rail-nav {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .rail-btn {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: none;
+      background: transparent;
+      color: var(--text-secondary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      position: relative;
+      transition: background-color 0.2s var(--ease-spring), color 0.2s var(--ease-spring), transform 0.12s var(--ease-press);
+    }
+
+    .rail-btn:hover {
+      background: var(--mist-gray);
+      color: var(--text-strong);
+    }
+
+    .rail-btn.active {
+      background: #273969;
+      color: #ffffff;
+      box-shadow: 0 6px 14px rgba(39, 57, 105, 0.24);
+    }
+
+    [data-theme="dark"] .rail-btn.active {
+      background: #405881;
+      color: #ffffff;
+    }
+
+    .rail-btn:active { transform: scale(0.92); }
+
+    .rail-btn[data-tip]::after {
+      content: attr(data-tip);
+      position: absolute;
+      left: 56px;
+      top: 50%;
+      transform: translateY(-50%) translateX(-4px);
+      background: #273969;
+      color: #ffffff;
+      font-size: 11.5px;
+      font-weight: 500;
+      padding: 5px 10px;
+      border-radius: var(--radius-full);
+      white-space: nowrap;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.18s var(--ease-spring), transform 0.18s var(--ease-spring);
+      box-shadow: 0 6px 16px rgba(18, 29, 61, 0.18);
+      z-index: 99;
+    }
+
+    .rail-btn:hover[data-tip]::after {
+      opacity: 1;
+      transform: translateY(-50%) translateX(0);
+    }
+
+    .rail-bottom {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* ── Main Content Workspace ── */
+    .workspace {
+      flex: 1;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    /* ── Minimal Top Header Bar ── */
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      padding: 4px 2px;
+    }
+
+    .topbar-left {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .topbar-title {
+      font-size: clamp(24px, 2.8vw, 32px);
+      font-weight: 500;
+      letter-spacing: -0.025em;
+      line-height: 1.1;
+      color: var(--text-strong);
+    }
+
+    .topbar-title em {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-weight: 400;
+      font-size: 1.12em;
+      letter-spacing: -0.01em;
+    }
+
+    .topbar-sub {
+      font-size: 12.5px;
+      color: var(--text-secondary);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .live-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--success);
+      box-shadow: 0 0 0 3px var(--success-bg);
+      display: inline-block;
+    }
+
+    .topbar-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    /* Pill Search Input */
+    .search-pill {
+      position: relative;
+      display: flex;
+      align-items: center;
+      width: 290px;
+      max-width: 100%;
+    }
+
+    .search-pill svg.search-svg {
+      position: absolute;
+      left: 15px;
+      color: var(--text-tertiary);
+      pointer-events: none;
+    }
+
     #search {
-      width: 100%; padding: 9px 12px 9px 36px;
-      border: 1px solid var(--border); border-radius: var(--radius);
-      background: var(--surface); font-size: 13px; font-family: inherit;
-      color: var(--text); outline: none;
+      width: 100%;
+      height: 42px;
+      padding: 0 36px 0 40px;
+      border-radius: var(--radius-full);
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 13px;
+      outline: none;
+      box-shadow: var(--shadow-ambient);
+      transition: border-color 0.2s var(--ease-spring), box-shadow 0.2s var(--ease-spring), width 0.25s var(--ease-spring);
     }
-    #search:focus { border-color: var(--accent); }
 
-    .filters { display: flex; gap: 6px; flex-wrap: wrap; }
-    .chip {
-      font-size: 12px; padding: 5px 12px; border-radius: 20px;
-      border: 1px solid var(--border); background: var(--surface);
-      color: var(--muted); cursor: pointer; font-family: inherit;
-      transition: all .12s;
+    #search::placeholder {
+      color: var(--text-tertiary);
     }
-    .chip:hover { border-color: #aaa; color: var(--text); }
-    .chip.active { background: var(--accent-bg); color: var(--accent); border-color: #93c5fd; }
-    .chip.active[data-type="archviz"]    { background: #fdf2ff; color: #7e22ce; border-color: #e9d5ff; }
-    .chip.active[data-type="conceito"]   { background: #fff7ed; color: #c2410c; border-color: #fed7aa; }
-    .chip.active[data-type="estudantil"] { background: #ecfdf5; color: #065f46; border-color: #a7f3d0; }
-    .chip.active[data-type="open"]       { background: #eff6ff; color: #1d4ed8; border-color: #bfdbfe; }
 
-    /* ── Stats bar ── */
-    .stats { display: flex; gap: 16px; margin-bottom: 1.25rem; flex-wrap: wrap; }
-    .stat { font-size: 12px; color: var(--muted); }
-    .stat strong { color: var(--text); }
+    #search:focus {
+      border-color: var(--navy-800);
+      box-shadow: 0 0 0 3px rgba(64, 88, 129, 0.14);
+    }
 
-    /* ── Grid ── */
-    .grid {
+    .search-clear {
+      position: absolute;
+      right: 11px;
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      border: none;
+      background: var(--mist-gray);
+      color: var(--text-secondary);
+      cursor: pointer;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      font-size: 11px;
+    }
+
+    .search-clear:hover {
+      background: var(--navy-800);
+      color: #ffffff;
+    }
+
+    /* Topbar Pill Select & CTA */
+    .pill-select-wrap {
+      height: 42px;
+      padding: 0 14px;
+      border-radius: var(--radius-full);
+      border: 1px solid var(--border);
+      background: var(--surface);
+      box-shadow: var(--shadow-ambient);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12.5px;
+      color: var(--text-secondary);
+    }
+
+    .sort-select {
+      border: none;
+      background: transparent;
+      color: var(--text-strong);
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      outline: none;
+    }
+
+    [data-theme="dark"] .sort-select option {
+      background: var(--surface);
+      color: var(--text);
+    }
+
+    .pill-btn {
+      height: 42px;
+      padding: 0 18px;
+      border-radius: var(--radius-full);
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-strong);
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      cursor: pointer;
+      box-shadow: var(--shadow-ambient);
+      transition: all 0.2s var(--ease-spring), transform 0.1s var(--ease-press);
+    }
+
+    .pill-btn:hover {
+      border-color: var(--navy-800);
+      transform: translateY(-1px);
+    }
+
+    .pill-btn:active { transform: scale(0.96); }
+
+    .pill-btn.primary-navy {
+      background: #273969;
+      border-color: #273969;
+      color: #ffffff;
+    }
+
+    .pill-btn.primary-navy:hover {
+      background: #405881;
+      border-color: #405881;
+    }
+
+    .pill-btn.active-toggle {
+      background: #405881;
+      border-color: #405881;
+      color: #ffffff;
+    }
+
+    .mobile-theme-btn {
+      display: none;
+    }
+
+    /* ── Payno 3-Column Bento Overview Row ── */
+    .bento-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      grid-template-columns: 1.15fr 1.15fr 1fr;
+      gap: 16px;
+    }
+
+    .bento-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      box-shadow: var(--shadow-ambient);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* 1. Hero Frosted Sky Card (Payno Balance Card Style) */
+    .bento-hero {
+      background: var(--hero-card-gradient);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+    }
+
+    [data-theme="dark"] .bento-hero {
+      border-color: rgba(216, 232, 248, 0.15);
+    }
+
+    .bento-hero-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
       gap: 12px;
     }
 
-    /* ── Card ── */
-    .card {
-      background: var(--surface); border: 1px solid var(--border);
-      border-radius: 12px; padding: 1rem 1.1rem;
-      display: flex; flex-direction: column; gap: 8px;
-      transition: border-color .15s;
-      border-top: 3px solid var(--border);
+    .bento-eyebrow {
+      font-size: 12px;
+      font-weight: 500;
+      opacity: 0.85;
+      letter-spacing: 0.01em;
     }
-    .card:hover { border-color: #bbb; border-top-color: var(--card-accent, #bbb); }
-    .card[data-type="archviz"]    { border-top-color: #a855f7; --card-accent: #a855f7; }
-    .card[data-type="conceito"]   { border-top-color: #f97316; --card-accent: #f97316; }
-    .card[data-type="estudantil"] { border-top-color: #10b981; --card-accent: #10b981; }
-    .card[data-type="open"]       { border-top-color: #3b82f6; --card-accent: #3b82f6; }
 
-    .card-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
-    .card-title { font-size: 14px; font-weight: 500; line-height: 1.35; flex: 1; }
+    .bento-hero-metric-row {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      margin-top: 4px;
+      flex-wrap: wrap;
+    }
+
+    .bento-big-num {
+      font-size: 38px;
+      font-weight: 300;
+      letter-spacing: -0.03em;
+      line-height: 1;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .bento-big-unit {
+      font-size: 14px;
+      font-weight: 500;
+      opacity: 0.9;
+    }
+
+    .delta-pill {
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: var(--radius-full);
+      background: rgba(255, 255, 255, 0.88);
+      color: #1f9d55;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      white-space: nowrap;
+      box-shadow: 0 4px 12px rgba(18, 29, 61, 0.08);
+    }
+
+    /* Payno Diagonal Hatched Progress Bar */
+    .hatch-progress-wrap {
+      background: rgba(255, 255, 255, 0.68);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-radius: var(--radius-md);
+      padding: 12px 14px;
+      color: #1b263b;
+      border: 1px solid rgba(255, 255, 255, 0.6);
+    }
+
+    [data-theme="dark"] .hatch-progress-wrap {
+      background: rgba(12, 18, 32, 0.55);
+      color: #eef2fa;
+      border-color: rgba(216, 232, 248, 0.12);
+    }
+
+    .hatch-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 11.5px;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+    .hatch-header span:last-child {
+      font-variant-numeric: tabular-nums;
+      opacity: 0.8;
+    }
+
+    .hatch-track {
+      position: relative;
+      height: 12px;
+      border-radius: var(--radius-full);
+      background: rgba(39, 57, 105, 0.12);
+      overflow: visible;
+    }
+
+    [data-theme="dark"] .hatch-track {
+      background: rgba(216, 232, 248, 0.14);
+    }
+
+    .hatch-fill {
+      position: relative;
+      height: 100%;
+      border-radius: var(--radius-full);
+      background: repeating-linear-gradient(
+        -45deg,
+        #273969,
+        #273969 5px,
+        #4a6491 5px,
+        #4a6491 10px
+      );
+      transition: width 0.6s var(--ease-spring);
+      min-width: 24px;
+    }
+
+    [data-theme="dark"] .hatch-fill {
+      background: repeating-linear-gradient(
+        -45deg,
+        #7ea4e0,
+        #7ea4e0 5px,
+        #4a6491 5px,
+        #4a6491 10px
+      );
+    }
+
+    .hatch-badge {
+      position: absolute;
+      right: -6px;
+      top: 50%;
+      transform: translateY(-50%);
+      background: #273969;
+      color: #ffffff;
+      font-size: 10px;
+      font-weight: 700;
+      padding: 3px 7px;
+      border-radius: var(--radius-full);
+      box-shadow: 0 3px 8px rgba(18, 29, 61, 0.25);
+      border: 2px solid #ffffff;
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Quick Action Circles (Payno Send/Add/Bills/QR row) */
+    .quick-actions {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+    }
+
+    .quick-action-btn {
+      background: none;
+      border: none;
+      color: #1b263b;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+      cursor: pointer;
+      font-family: inherit;
+      transition: transform 0.12s var(--ease-press);
+    }
+
+    [data-theme="dark"] .quick-action-btn {
+      color: #eef2fa;
+    }
+
+    .quick-action-btn:active { transform: scale(0.93); }
+
+    .quick-circle {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.88);
+      color: #273969;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 12px rgba(27, 38, 59, 0.1);
+      transition: background 0.2s, transform 0.25s var(--ease-spring), color 0.2s;
+    }
+
+    .quick-action-btn:hover .quick-circle {
+      transform: translateY(-2px);
+      background: #ffffff;
+    }
+
+    .quick-action-btn.is-active .quick-circle {
+      background: #273969;
+      color: #ffffff;
+    }
+
+    .quick-label {
+      font-size: 11px;
+      font-weight: 600;
+      color: #1b263b;
+      text-shadow: 0 1px 2px rgba(255, 255, 255, 0.5);
+    }
+
+    [data-theme="dark"] .quick-label {
+      color: #eef2fa;
+      text-shadow: none;
+    }
+
+    /* 2. Center Column — Activity Pill Bar Chart + Mini KPIs */
+    .kpi-pair {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .mini-kpi {
+      background: var(--surface-muted);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 11px 13px;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .mini-kpi-label {
+      font-size: 11px;
+      color: var(--text-secondary);
+      font-weight: 500;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .mini-kpi-val {
+      font-size: 20px;
+      font-weight: 500;
+      color: var(--text-strong);
+      letter-spacing: -0.02em;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .chart-box {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      flex: 1;
+      justify-content: flex-end;
+    }
+
+    .chart-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--text-strong);
+    }
+
+    .chart-sub {
+      font-size: 11px;
+      font-weight: 500;
+      color: var(--text-tertiary);
+    }
+
+    .pill-bars {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      align-items: end;
+      gap: 10px;
+      height: 92px;
+      padding-top: 16px;
+    }
+
+    .pill-bar-col {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+      height: 100%;
+      justify-content: flex-end;
+      cursor: pointer;
+    }
+
+    .pill-bar-track {
+      width: 100%;
+      max-width: 34px;
+      height: 64px;
+      border-radius: var(--radius-full);
+      background: var(--mist-gray);
+      display: flex;
+      align-items: flex-end;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .pill-bar-fill {
+      width: 100%;
+      border-radius: var(--radius-full);
+      background: #cfd8e8;
+      transition: height 0.55s var(--ease-spring), background 0.2s;
+    }
+
+    [data-theme="dark"] .pill-bar-fill {
+      background: #2b3a5c;
+    }
+
+    .pill-bar-col.is-peak .pill-bar-fill,
+    .pill-bar-col.is-selected .pill-bar-fill {
+      background: repeating-linear-gradient(
+        -45deg,
+        #273969,
+        #273969 4px,
+        #405881 4px,
+        #405881 8px
+      );
+    }
+
+    [data-theme="dark"] .pill-bar-col.is-peak .pill-bar-fill,
+    [data-theme="dark"] .pill-bar-col.is-selected .pill-bar-fill {
+      background: repeating-linear-gradient(
+        -45deg,
+        #7ea4e0,
+        #7ea4e0 4px,
+        #4a6491 4px,
+        #4a6491 8px
+      );
+    }
+
+    .pill-bar-col:hover .pill-bar-fill {
+      background: #405881;
+    }
+
+    .pill-bar-label {
+      font-size: 11px;
+      font-weight: 500;
+      color: var(--text-secondary);
+      white-space: nowrap;
+    }
+
+    .pill-bar-col.is-selected .pill-bar-label {
+      color: var(--text-strong);
+      font-weight: 700;
+    }
+
+    /* 3. Right Spotlight Card (Next Deadline — Payno Visa / Action Rail Card) */
+    .bento-spotlight {
+      background: var(--spotlight-gradient);
+      color: #ffffff;
+      border: none;
+    }
+
+    .spotlight-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .spotlight-tag {
+      font-size: 11px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: var(--radius-full);
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      color: #ffffff;
+      letter-spacing: 0.02em;
+    }
+
+    .spotlight-expand {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: transform 0.2s var(--ease-spring), background 0.2s;
+    }
+
+    .spotlight-expand:hover {
+      background: rgba(255, 255, 255, 0.28);
+      transform: translate(1px, -1px);
+    }
+
+    .spotlight-title {
+      font-size: 18px;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      line-height: 1.25;
+      color: #ffffff;
+      margin-top: 4px;
+    }
+
+    .spotlight-org {
+      font-size: 12px;
+      color: rgba(255, 255, 255, 0.78);
+      margin-top: 4px;
+    }
+
+    .spotlight-bottom {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 10px;
+      padding-top: 10px;
+      border-top: 1px solid rgba(255, 255, 255, 0.16);
+    }
+
+    .spotlight-prize {
+      font-size: 24px;
+      font-weight: 300;
+      letter-spacing: -0.025em;
+      line-height: 1.1;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .spotlight-deadline {
+      font-size: 11px;
+      color: rgba(255, 255, 255, 0.8);
+      margin-top: 3px;
+    }
+
+    .spotlight-cta {
+      height: 36px;
+      padding: 0 14px;
+      border-radius: var(--radius-full);
+      background: #ffffff;
+      color: #273969;
+      font-size: 12px;
+      font-weight: 600;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      white-space: nowrap;
+      transition: transform 0.12s var(--ease-press), box-shadow 0.2s;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    }
+
+    .spotlight-cta:hover {
+      transform: translateY(-1px);
+    }
+
+    .spotlight-cta:active { transform: scale(0.95); }
+
+    /* ── Filter Bar & Status Row ── */
+    .filter-toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      padding: 4px 2px;
+    }
+
+    .filter-pills {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .filter-pill {
+      height: 36px;
+      padding: 0 15px;
+      border-radius: var(--radius-full);
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-secondary);
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 500;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.2s var(--ease-spring), transform 0.1s var(--ease-press);
+    }
+
+    .filter-pill:hover {
+      color: var(--text-strong);
+      border-color: var(--navy-600);
+    }
+
+    .filter-pill.active {
+      background: #273969;
+      border-color: #273969;
+      color: #ffffff;
+      font-weight: 600;
+      box-shadow: 0 4px 12px rgba(39, 57, 105, 0.18);
+    }
+
+    [data-theme="dark"] .filter-pill.active {
+      background: #405881;
+      border-color: #405881;
+    }
+
+    .filter-pill:active { transform: scale(0.95); }
+
+    .filter-count {
+      font-size: 11px;
+      opacity: 0.72;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .stats-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .stat-pill {
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--text-secondary);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 6px 12px;
+      border-radius: var(--radius-full);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .stat-pill strong {
+      color: var(--text-strong);
+      font-weight: 600;
+    }
+
+    /* ── Competitions Cards Grid ── */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+      gap: 16px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+      box-shadow: var(--shadow-ambient);
+      transition: transform 0.32s var(--ease-spring), box-shadow 0.32s var(--ease-spring), border-color 0.25s var(--ease-spring), opacity 0.25s;
+      cursor: pointer;
+      position: relative;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-hover);
+      border-color: rgba(64, 88, 129, 0.26);
+    }
+
+    .card:active {
+      transform: scale(0.985) translateY(-1px);
+      transition-duration: 0.1s;
+    }
+
+    /* Closed Cards State (Grayed & Muted, keeping red results link vivid) */
+    .card.card-closed {
+      background: var(--surface-muted);
+      border-color: var(--border-subtle);
+      box-shadow: none;
+    }
+
+    .card.card-closed .card-top,
+    .card.card-closed .card-badges-row,
+    .card.card-closed .card-desc,
+    .card.card-closed .card-ledger,
+    .card.card-closed .source-tag,
+    .card.card-closed .card-cta-link {
+      opacity: 0.56;
+      filter: grayscale(100%);
+      transition: opacity 0.25s var(--ease-spring), filter 0.25s var(--ease-spring);
+    }
+
+    .card.card-closed:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-ambient);
+    }
+
+    .card.card-closed:hover .card-top,
+    .card.card-closed:hover .card-badges-row,
+    .card.card-closed:hover .card-desc,
+    .card.card-closed:hover .card-ledger,
+    .card.card-closed:hover .source-tag,
+    .card.card-closed:hover .card-cta-link {
+      opacity: 0.88;
+      filter: grayscale(30%);
+    }
+
+    .card-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .card-identity {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      flex: 1;
+      min-width: 0;
+    }
+
+    .card-icon-circle {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: var(--mist-gray);
+      color: var(--text-strong);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      border: 1px solid var(--border-subtle);
+    }
+
+    .card-title-block {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .card-title {
+      font-size: 15.5px;
+      font-weight: 600;
+      letter-spacing: -0.015em;
+      line-height: 1.3;
+      color: var(--text-strong);
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      overflow-wrap: anywhere;
+    }
+
+    .card-org-row {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      color: var(--text-secondary);
+      margin-top: 3px;
+      flex-wrap: wrap;
+    }
+
+    .dot-sep {
+      width: 3px;
+      height: 3px;
+      border-radius: 50%;
+      background: var(--text-tertiary);
+    }
+
+    /* Payno Signature Circular ↗ Expander */
+    .card-arrow-btn {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: var(--mist-gray);
+      color: var(--text-strong);
+      border: 1px solid var(--border-subtle);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: background 0.2s, color 0.2s, transform 0.2s var(--ease-spring);
+    }
+
+    .card:hover .card-arrow-btn {
+      background: #273969;
+      color: #ffffff;
+      transform: translate(1px, -1px);
+    }
+
+    [data-theme="dark"] .card:hover .card-arrow-btn {
+      background: #405881;
+    }
+
+    .card-badges-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-top: 10px;
+    }
 
     .badge {
-      font-size: 11px; font-weight: 500; padding: 3px 8px;
-      border-radius: 20px; white-space: nowrap; flex-shrink: 0;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: var(--radius-full);
+      letter-spacing: 0.01em;
+      white-space: nowrap;
     }
-    .badge-archviz    { background: #fdf2ff; color: #7e22ce; border: 1px solid #e9d5ff; }
-    .badge-conceito   { background: #fff7ed; color: #c2410c; border: 1px solid #fed7aa; }
-    .badge-estudantil { background: #ecfdf5; color: #065f46; border: 1px solid #a7f3d0; }
-    .badge-open       { background: #eff6ff; color: #1d4ed8; border: 1px solid #bfdbfe; }
 
-    .card-org { font-size: 12px; color: var(--muted); }
-    .card-desc { font-size: 12px; color: #4b5563; line-height: 1.55; }
+    .badge-archviz { background: var(--purple-bg); color: var(--purple); }
+    .badge-conceito { background: var(--info-bg); color: var(--info); }
+    .badge-estudantil { background: var(--success-bg); color: var(--success); }
+    .badge-open { background: var(--mist-gray); color: var(--text-secondary); }
+    .badge-closed { background: var(--mist-gray); color: var(--text-tertiary); }
 
-    .meta { display: flex; flex-direction: column; gap: 5px; }
-    .meta-row { display: flex; align-items: center; gap: 7px; font-size: 12px; color: #4b5563; }
-    .meta-row svg { flex-shrink: 0; color: var(--muted); }
-
-    .prize { color: var(--success); font-weight: 500; }
-
-    .days {
-      font-size: 11px; font-weight: 500; padding: 2px 6px;
-      border-radius: 4px; margin-left: auto;
+    .days-pill {
+      font-size: 11px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: var(--radius-full);
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
     }
-    .days-ok     { background: var(--success-bg); color: var(--success); }
-    .days-warn   { background: var(--warning-bg); color: var(--warning); }
-    .days-urgent { background: var(--danger-bg);  color: var(--danger);  }
-    .days-closed { background: #f3f4f6;           color: var(--muted);   }
 
-    .card-footer { margin-top: 2px; padding-top: 8px; border-top: 1px solid var(--border); }
-    .ext-link {
-      font-size: 12px; color: var(--accent); text-decoration: none;
-      display: inline-flex; align-items: center; gap: 4px;
+    .days-pill.ok { background: var(--success-bg); color: var(--success); }
+    .days-pill.warn { background: var(--warning-bg); color: var(--warning); }
+    .days-pill.urgent { background: var(--danger-bg); color: var(--danger); }
+    .days-pill.upcoming { background: var(--info-bg); color: var(--info); }
+    .days-pill.closed { background: var(--mist-gray); color: var(--text-tertiary); }
+
+    .card.card-upcoming {
+      border-style: dashed;
+      border-color: rgba(45, 102, 184, 0.34);
     }
-    .ext-link:hover { text-decoration: underline; }
 
-    /* ── Empty / Loading ── */
-    .message { text-align: center; padding: 3rem 1rem; color: var(--muted); font-size: 14px; grid-column: 1/-1; }
-    .spinner { display: inline-block; width: 20px; height: 20px; border: 2px solid var(--border); border-top-color: var(--accent); border-radius: 50%; animation: spin .6s linear infinite; margin-bottom: 8px; }
+    .card-desc {
+      font-size: 13px;
+      color: var(--text-secondary);
+      line-height: 1.5;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      margin-top: 10px;
+    }
+
+    /* Inner Meta Container (Payno Rounded Ledger Box) */
+    .card-ledger {
+      background: var(--surface-muted);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 12px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .ledger-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 12px;
+    }
+
+    .ledger-label {
+      color: var(--text-secondary);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .ledger-label svg {
+      color: var(--text-tertiary);
+    }
+
+    .ledger-val {
+      font-weight: 600;
+      color: var(--text-strong);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .ledger-prize {
+      font-weight: 600;
+      color: var(--success);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .card-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 10px;
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .source-tag {
+      font-size: 11px;
+      color: var(--text-tertiary);
+      font-weight: 500;
+      text-transform: capitalize;
+    }
+
+    .card-cta-link {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--navy-800);
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    [data-theme="dark"] .card-cta-link {
+      color: var(--info);
+    }
+
+    .card-cta-link:hover {
+      text-decoration: underline;
+    }
+
+    .card-footer-actions {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+
+    .results-link {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--danger);
+      background: var(--danger-bg);
+      border: 1px solid rgba(220, 38, 38, 0.24);
+      padding: 5px 11px;
+      border-radius: var(--radius-full);
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      transition: background 0.2s, transform 0.12s var(--ease-press), border-color 0.2s;
+    }
+
+    .results-link:hover {
+      background: #dc2626;
+      border-color: #dc2626;
+      color: #ffffff;
+      transform: translateY(-1px);
+    }
+
+    .results-link:active {
+      transform: scale(0.96);
+    }
+
+    .results-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: currentColor;
+      flex-shrink: 0;
+    }
+
+    /* ── Empty / Loading States ── */
+    .message-container {
+      grid-column: 1 / -1;
+      padding: 4.5rem 1.5rem;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+    }
+
+    .payno-spinner {
+      width: 28px;
+      height: 28px;
+      border: 2.5px solid var(--mist-gray);
+      border-top-color: var(--navy-900);
+      border-radius: 50%;
+      animation: spin 0.75s linear infinite;
+    }
+
     @keyframes spin { to { transform: rotate(360deg); } }
 
-    /* ── Source legend ── */
-    .legend { margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid var(--border); font-size: 12px; color: var(--muted); }
-    .legend a { color: var(--accent); text-decoration: none; }
-    .legend a:hover { text-decoration: underline; }
+    .empty-title {
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--text-strong);
+    }
 
-    @media (max-width: 500px) {
-      .grid { grid-template-columns: 1fr; }
+    .empty-subtitle {
+      font-size: 13px;
+      color: var(--text-secondary);
+      max-width: 340px;
+    }
+
+    /* ── Footer ── */
+    .footer-bar {
+      margin-top: 12px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      font-size: 12px;
+      color: var(--text-tertiary);
+    }
+
+    .footer-links {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .footer-links a {
+      color: var(--text-secondary);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .footer-links a:hover {
+      color: var(--text-strong);
+      text-decoration: underline;
+    }
+
+    /* ── Payno Modal Sheet with Floating Circular Close Button Above Top Edge ── */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(18, 29, 61, 0.42);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      z-index: 999;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.28s var(--ease-spring);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 3.5rem 1.25rem 1.5rem;
+    }
+
+    .modal-backdrop.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .sheet-wrapper {
+      position: relative;
+      max-width: 520px;
+      width: 100%;
+      transform: scale(0.95) translateY(16px);
+      transition: transform 0.35s var(--ease-spring);
+    }
+
+    .modal-backdrop.open .sheet-wrapper {
+      transform: scale(1) translateY(0);
+    }
+
+    .sheet-floating-close {
+      position: absolute;
+      top: -50px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: var(--surface);
+      color: var(--text-strong);
+      border: 1px solid var(--border);
+      box-shadow: 0 8px 20px rgba(18, 29, 61, 0.2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: transform 0.15s var(--ease-press), background 0.2s;
+    }
+
+    .sheet-floating-close:hover {
+      background: #273969;
+      color: #ffffff;
+    }
+
+    .sheet-floating-close:active {
+      transform: translateX(-50%) scale(0.92);
+    }
+
+    .sheet-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-xl);
+      padding: 26px;
+      box-shadow: var(--shadow-modal);
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      max-height: calc(100vh - 90px);
+      overflow-y: auto;
+    }
+
+    .sheet-header {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .sheet-badges {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .sheet-title {
+      font-size: 22px;
+      font-weight: 600;
+      letter-spacing: -0.025em;
+      line-height: 1.22;
+      color: var(--text-strong);
+      margin-top: 4px;
+    }
+
+    .sheet-org {
+      font-size: 13px;
+      color: var(--text-secondary);
+    }
+
+    .sheet-meta-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      background: var(--surface-muted);
+      padding: 14px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-subtle);
+    }
+
+    .sheet-meta-col {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .sheet-meta-col span:first-child {
+      font-size: 10.5px;
+      font-weight: 600;
+      color: var(--text-tertiary);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .sheet-meta-col span:last-child {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--text-strong);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .sheet-desc {
+      font-size: 14px;
+      color: var(--text-secondary);
+      line-height: 1.58;
+    }
+
+    .sheet-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .sheet-action-btn {
+      height: 46px;
+      border-radius: var(--radius-full);
+      background: #405881;
+      color: #ffffff;
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 6px 0 20px;
+      transition: background 0.2s, transform 0.12s var(--ease-press);
+      box-shadow: 0 8px 20px rgba(39, 57, 105, 0.22);
+    }
+
+    .sheet-action-btn:hover {
+      background: #273969;
+    }
+
+    .sheet-action-btn:active {
+      transform: scale(0.98);
+    }
+
+    .sheet-action-btn.results-btn {
+      background: #dc2626;
+      box-shadow: 0 8px 20px rgba(220, 38, 38, 0.24);
+    }
+
+    .sheet-action-btn.results-btn:hover {
+      background: #b91c1c;
+    }
+
+    .sheet-action-btn.results-btn .sheet-cta-knob {
+      color: #dc2626;
+    }
+
+    .sheet-action-btn.secondary-outline {
+      background: var(--surface-muted);
+      color: var(--text-strong);
+      border: 1px solid var(--border);
+      box-shadow: none;
+    }
+
+    .sheet-action-btn.secondary-outline:hover {
+      background: var(--mist-gray);
+    }
+
+    .sheet-cta-knob {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: #ffffff;
+      color: #273969;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* ── Accessibility: Reduced Motion & Reduced Transparency ── */
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+      }
+      .card:hover { transform: none !important; }
+    }
+
+    @media (prefers-reduced-transparency: reduce) {
+      .side-rail, .hatch-progress-wrap, .modal-backdrop {
+        backdrop-filter: none !important;
+      }
+      .side-rail { background: var(--surface); }
+    }
+
+    /* ── Responsive Breakpoints ── */
+    @media (max-width: 1080px) {
+      .bento-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+      .bento-spotlight {
+        grid-column: 1 / -1;
+      }
+    }
+
+    @media (max-width: 820px) {
+      .app-shell {
+        flex-direction: column;
+        padding: 14px 14px 48px;
+        gap: 14px;
+      }
+      .side-rail {
+        display: none;
+      }
+      .mobile-theme-btn {
+        display: inline-flex;
+      }
+      .bento-grid {
+        grid-template-columns: 1fr;
+      }
+      .search-pill {
+        width: 100%;
+      }
+      .grid {
+        grid-template-columns: 1fr;
+      }
+      .sheet-meta-grid {
+        grid-template-columns: 1fr;
+      }
     }
   </style>
 </head>
 <body>
-<div class="page">
 
-  <div class="header">
-    <h1>🏛 Concursos de Arquitetura &amp; Archviz</h1>
-    <p>Competições internacionais abertas — atualizado automaticamente todo dia</p>
-    <p class="updated" id="updated-at"></p>
+  <!-- Atmospheric Payno Background -->
+  <div class="ambient-canvas" aria-hidden="true">
+    <div class="aura-top-left"></div>
+    <div class="aura-top-right"></div>
+    <div class="watermark-arc"></div>
   </div>
 
-  <div class="controls">
-    <div class="search-wrap">
-      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
-      <input type="text" id="search" placeholder="Buscar por nome, organizador ou local..." />
-    </div>
-    <div class="filters" id="filters"></div>
-  </div>
+  <div class="app-shell">
+    <!-- Payno Slim Left Icon Rail -->
+    <aside class="side-rail" aria-label="Navegação por categoria">
+      <a href="#" class="rail-brand" title="Arch Competitions" onclick="setFilter('all'); return false;">a</a>
 
-  <div class="stats" id="stats"></div>
-  <div class="grid" id="grid">
-    <div class="message"><div class="spinner"></div><br>Carregando concursos...</div>
-  </div>
+      <nav class="rail-nav" id="rail-nav">
+        <button class="rail-btn active" data-type="all" data-tip="Todos os Concursos" onclick="setFilter('all')" aria-label="Todos os Concursos">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/>
+          </svg>
+        </button>
+        <button class="rail-btn" data-type="archviz" data-tip="Archviz &amp; 3D" onclick="setFilter('archviz')" aria-label="Archviz">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/>
+          </svg>
+        </button>
+        <button class="rail-btn" data-type="conceito" data-tip="Conceito &amp; Ideias" onclick="setFilter('conceito')" aria-label="Conceito">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/>
+          </svg>
+        </button>
+        <button class="rail-btn" data-type="estudantil" data-tip="Estudantil" onclick="setFilter('estudantil')" aria-label="Estudantil">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/>
+          </svg>
+        </button>
+        <button class="rail-btn" data-type="open" data-tip="Aberto Geral" onclick="setFilter('open')" aria-label="Aberto Geral">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+          </svg>
+        </button>
+      </nav>
 
-  <div class="legend">
-    Fontes: <a href="https://competitions.archi" target="_blank">competitions.archi</a> ·
-    <a href="https://architecturecompetitions.com" target="_blank">Buildner</a> ·
-    <a href="https://bustler.net/competitions" target="_blank">Bustler</a> ·
-    <a href="https://www.archdaily.com/architecture-competitions" target="_blank">ArchDaily</a>
-    — Dados atualizados via GitHub Actions diariamente.
-  </div>
-</div>
-
-<script>
-const TYPE_LABEL = { archviz: 'Archviz', conceito: 'Conceito', estudantil: 'Estudantil', open: 'Aberto' };
-const TYPE_CLASS = { archviz: 'badge-archviz', conceito: 'badge-conceito', estudantil: 'badge-estudantil', open: 'badge-open' };
-
-let allData = [];
-let activeFilter = 'all';
-
-function daysUntil(deadlineStr) {
-  if (!deadlineStr) return null;
-  const [d, m, y] = deadlineStr.split('/').map(Number);
-  const diff = Math.round((new Date(y, m - 1, d) - new Date()) / 86400000);
-  return diff;
-}
-
-function daysEl(deadlineStr) {
-  const d = daysUntil(deadlineStr);
-  if (d === null) return '';
-  if (d < 0)  return `<span class="days days-closed">encerrado</span>`;
-  if (d <= 21) return `<span class="days days-urgent">${d}d restantes</span>`;
-  if (d <= 60) return `<span class="days days-warn">${d}d restantes</span>`;
-  return `<span class="days days-ok">${d}d restantes</span>`;
-}
-
-function icon(path) {
-  return `<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${path}</svg>`;
-}
-const ICON_CAL   = icon('<rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/>');
-const ICON_PRIZE = icon('<circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/>');
-const ICON_GLOBE = icon('<circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>');
-const ICON_EXT   = icon('<path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/>');
-
-function renderGrid() {
-  const q = (document.getElementById('search').value || '').toLowerCase();
-  const filtered = allData.filter(c => {
-    const matchType = activeFilter === 'all' || c.type === activeFilter;
-    const matchQ = !q || [c.title, c.org, c.location].join(' ').toLowerCase().includes(q);
-    return matchType && matchQ;
-  });
-
-  const open = filtered.filter(c => (daysUntil(c.deadline) ?? 1) >= 0).length;
-  document.getElementById('stats').innerHTML =
-    `<span class="stat"><strong>${filtered.length}</strong> concursos</span>` +
-    `<span class="stat"><strong>${open}</strong> abertos</span>`;
-
-  const grid = document.getElementById('grid');
-  if (!filtered.length) {
-    grid.innerHTML = `<div class="message">Nenhum concurso encontrado.</div>`;
-    return;
-  }
-
-  grid.innerHTML = filtered.map(c => `
-    <div class="card" data-type="${c.type}">
-      <div class="card-top">
-        <span class="card-title">${esc(c.title)}</span>
-        <span class="badge ${TYPE_CLASS[c.type] || 'badge-open'}">${TYPE_LABEL[c.type] || c.type}</span>
+      <div class="rail-bottom">
+        <button class="rail-btn" id="theme-btn" data-tip="Alternar Tema" aria-label="Alternar tema">
+          <svg class="theme-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/>
+          </svg>
+          <svg class="theme-moon" style="display:none;" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+          </svg>
+        </button>
       </div>
-      <span class="card-org">${esc(c.org)} · ${esc(c.location)}</span>
-      <p class="card-desc">${esc(c.desc)}</p>
-      <div class="meta">
-        <div class="meta-row">
-          ${ICON_CAL}
-          <span>Submissão: ${c.deadline || '—'}</span>
-          ${daysEl(c.deadline)}
+    </aside>
+
+    <!-- Main Workspace -->
+    <main class="workspace">
+
+      <!-- Minimal Top Header -->
+      <header class="topbar">
+        <div class="topbar-left">
+          <h1 class="topbar-title">Concursos <em>Internacionais</em></h1>
+          <div class="topbar-sub">
+            <span class="live-dot"></span>
+            <span>Arquitetura, Urbanismo &amp; Archviz</span>
+            <span>·</span>
+            <span id="updated-at">Sincronizando dados...</span>
+          </div>
         </div>
-        <div class="meta-row">${ICON_PRIZE}<span class="prize">${esc(c.prize)}</span></div>
-        <div class="meta-row">${ICON_GLOBE}<span>${esc(c.lang)}</span></div>
-      </div>
-      <div class="card-footer">
-        <a class="ext-link" href="${esc(c.url)}" target="_blank" rel="noopener">
-          Ver detalhes ${ICON_EXT}
-        </a>
+
+        <div class="topbar-actions">
+          <div class="search-pill">
+            <svg class="search-svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
+            </svg>
+            <input type="text" id="search" placeholder="Buscar concurso, cidade ou organizador..." autocomplete="off" />
+            <button class="search-clear" id="search-clear" aria-label="Limpar busca">✕</button>
+          </div>
+
+          <div class="pill-select-wrap">
+            <span>Ordenar:</span>
+            <select class="sort-select" id="sort-select">
+              <option value="registration" selected>Inscrição mais próxima</option>
+              <option value="deadline">Submissão mais próxima</option>
+              <option value="title">Título (A-Z)</option>
+            </select>
+          </div>
+
+          <button class="pill-btn" id="open-only-btn" type="button" title="Mostrar apenas concursos com inscrições abertas">
+            <span>Somente abertos</span>
+          </button>
+
+          <button class="pill-btn" id="with-results-btn" type="button" title="Mostrar apenas concursos com página de premiados publicada">
+            <span>Com resultados</span>
+          </button>
+
+          <button class="pill-btn mobile-theme-btn" id="mobile-theme-btn" type="button" aria-label="Alternar tema">
+            <svg class="theme-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/>
+            </svg>
+            <svg class="theme-moon" style="display:none;" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+            </svg>
+          </button>
+        </div>
+      </header>
+
+      <!-- Payno 3-Column Bento Summary Grid -->
+      <section class="bento-grid" aria-label="Resumo do painel">
+
+        <!-- Bento 1: Frosted Sky Hero Card with Hatched Progress & 4 Quick Category Circles -->
+        <div class="bento-card bento-hero">
+          <div class="bento-hero-top">
+            <div>
+              <div class="bento-eyebrow">Editais Disponíveis Agora</div>
+              <div class="bento-hero-metric-row">
+                <span class="bento-big-num" id="hero-open-count">—</span>
+                <span class="bento-big-unit" id="hero-open-label">abertos</span>
+              </div>
+            </div>
+            <span class="delta-pill" id="hero-status-pill">↗ Monitoramento diário</span>
+          </div>
+
+          <div class="hatch-progress-wrap">
+            <div class="hatch-header">
+              <span>Proporção de concursos abertos</span>
+              <span id="hatch-fraction">— / —</span>
+            </div>
+            <div class="hatch-track">
+              <div class="hatch-fill" id="hatch-fill" style="width: 0%;">
+                <span class="hatch-badge" id="hatch-pct">0%</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="quick-actions" id="quick-actions">
+            <button class="quick-action-btn" data-type="archviz" onclick="setFilter('archviz')">
+              <span class="quick-circle">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+              </span>
+              <span class="quick-label">Archviz</span>
+            </button>
+            <button class="quick-action-btn" data-type="conceito" onclick="setFilter('conceito')">
+              <span class="quick-circle">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+              </span>
+              <span class="quick-label">Conceito</span>
+            </button>
+            <button class="quick-action-btn" data-type="estudantil" onclick="setFilter('estudantil')">
+              <span class="quick-circle">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              </span>
+              <span class="quick-label">Estudantil</span>
+            </button>
+            <button class="quick-action-btn" data-type="open" onclick="setFilter('open')">
+              <span class="quick-circle">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/></svg>
+              </span>
+              <span class="quick-label">Aberto</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Bento 2: Mini KPIs + Payno Vertical Pill-Bar Activity Chart -->
+        <div class="bento-card">
+          <div class="kpi-pair">
+            <div class="mini-kpi">
+              <div class="mini-kpi-label">
+                <span>Total catalogado</span>
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+              </div>
+              <div class="mini-kpi-val" id="kpi-total">—</div>
+            </div>
+            <div class="mini-kpi">
+              <div class="mini-kpi-label">
+                <span>Encerrados</span>
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              </div>
+              <div class="mini-kpi-val" id="kpi-closed">—</div>
+            </div>
+          </div>
+
+          <div class="chart-box">
+            <div class="chart-header">
+              <span>Distribuição por Categoria</span>
+              <span class="chart-sub">Clique na barra para filtrar</span>
+            </div>
+            <div class="pill-bars" id="category-chart"></div>
+          </div>
+        </div>
+
+        <!-- Bento 3: Spotlight Card (Next Urgent Registration Deadline) -->
+        <div class="bento-card bento-spotlight" id="spotlight-card">
+          <div class="spotlight-top">
+            <span class="spotlight-tag" id="spotlight-tag">Próximo Prazo</span>
+            <button class="spotlight-expand" id="spotlight-expand-btn" title="Ver ficha completa" aria-label="Ver ficha completa">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M7 17 17 7"/><path d="M7 7h10v10"/>
+              </svg>
+            </button>
+          </div>
+
+          <div>
+            <h2 class="spotlight-title" id="spotlight-title">Carregando destaque...</h2>
+            <div class="spotlight-org" id="spotlight-org">Aguardando sincronização</div>
+          </div>
+
+          <div class="spotlight-bottom">
+            <div>
+              <div class="spotlight-prize" id="spotlight-prize">—</div>
+              <div class="spotlight-deadline" id="spotlight-deadline">Inscrição: —</div>
+            </div>
+            <a href="#" class="spotlight-cta" id="spotlight-cta" target="_blank" rel="noopener">
+              <span>Abrir Edital</span>
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+            </a>
+          </div>
+        </div>
+
+      </section>
+
+      <!-- Filter Pills & Live Stats -->
+      <section class="filter-toolbar">
+        <div class="filter-pills" id="filters"></div>
+        <div class="stats-row" id="stats">
+          <span class="stat-pill">Carregando...</span>
+        </div>
+      </section>
+
+      <!-- Competitions Grid -->
+      <section class="grid" id="grid">
+        <div class="message-container">
+          <div class="payno-spinner"></div>
+          <span style="font-size: 13px; font-weight: 500; color: var(--text-secondary);">Carregando concursos...</span>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <footer class="footer-bar">
+        <div class="footer-links">
+          <span>Fontes:</span>
+          <a href="https://competitions.archi" target="_blank" rel="noopener">Competitions.archi</a>
+          <span>·</span>
+          <a href="https://architecturecompetitions.com" target="_blank" rel="noopener">Buildner</a>
+          <span>·</span>
+          <a href="https://bustler.net/competitions" target="_blank" rel="noopener">Bustler</a>
+          <span>·</span>
+          <a href="https://www.archdaily.com/architecture-competitions" target="_blank" rel="noopener">ArchDaily</a>
+        </div>
+        <span>Atualizado diariamente via GitHub Actions</span>
+      </footer>
+
+    </main>
+  </div>
+
+  <!-- Payno Detail Sheet Modal -->
+  <div class="modal-backdrop" id="modal-backdrop">
+    <div class="sheet-wrapper">
+      <button class="sheet-floating-close" id="sheet-close" aria-label="Fechar">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+
+      <div class="sheet-card" id="sheet-card">
+        <div class="sheet-header">
+          <div class="sheet-badges">
+            <span class="badge" id="sheet-badge">Tipo</span>
+            <span class="days-pill" id="sheet-days-pill">—</span>
+          </div>
+          <h2 class="sheet-title" id="sheet-title">Título do Concurso</h2>
+          <div class="sheet-org" id="sheet-org">Organizador</div>
+        </div>
+
+        <div class="sheet-meta-grid">
+          <div class="sheet-meta-col">
+            <span>Inscrições até</span>
+            <span id="sheet-registration">—</span>
+          </div>
+          <div class="sheet-meta-col">
+            <span>Submissão final</span>
+            <span id="sheet-deadline">—</span>
+          </div>
+          <div class="sheet-meta-col">
+            <span>Premiação total</span>
+            <span id="sheet-prize" style="color: var(--success);">—</span>
+          </div>
+          <div class="sheet-meta-col">
+            <span>Idioma &amp; Local</span>
+            <span id="sheet-location">—</span>
+          </div>
+        </div>
+
+        <p class="sheet-desc" id="sheet-desc">Descrição completa</p>
+
+        <div class="sheet-actions">
+          <a href="#" class="sheet-action-btn results-btn" id="sheet-results-link" target="_blank" rel="noopener" style="display: none;">
+            <span>Ver Página dos Premiados</span>
+            <span class="sheet-cta-knob">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M7 17 17 7"/><path d="M7 7h10v10"/>
+              </svg>
+            </span>
+          </a>
+
+          <a href="#" class="sheet-action-btn" id="sheet-link" target="_blank" rel="noopener">
+            <span>Acessar Página Oficial do Concurso</span>
+            <span class="sheet-cta-knob">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M7 17 17 7"/><path d="M7 7h10v10"/>
+              </svg>
+            </span>
+          </a>
+        </div>
       </div>
     </div>
-  `).join('');
-}
+  </div>
 
-function esc(str) {
-  if (!str) return '';
-  return String(str).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
-}
+  <script>
+    const TYPE_LABEL = {
+      all: 'Todos',
+      archviz: 'Archviz',
+      conceito: 'Conceito',
+      estudantil: 'Estudantil',
+      open: 'Aberto Geral'
+    };
 
-function initFilters() {
-  const types = ['all', 'archviz', 'conceito', 'estudantil', 'open'];
-  const labels = { all: 'Todos', archviz: 'Archviz', conceito: 'Conceito', estudantil: 'Estudantil', open: 'Aberto geral' };
-  document.getElementById('filters').innerHTML = types.map(t =>
-    `<button class="chip${t === activeFilter ? ' active' : ''}" data-type="${t}" onclick="setFilter('${t}')">${labels[t]}</button>`
-  ).join('');
-}
+    const TYPE_CLASS = {
+      archviz: 'badge-archviz',
+      conceito: 'badge-conceito',
+      estudantil: 'badge-estudantil',
+      open: 'badge-open'
+    };
 
-function setFilter(t) { activeFilter = t; initFilters(); renderGrid(); }
+    const CATEGORY_ICONS = {
+      archviz: '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>',
+      conceito: '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>',
+      estudantil: '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>',
+      open: '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>'
+    };
 
-document.getElementById('search').addEventListener('input', renderGrid);
+    let allData = [];
+    let activeFilter = 'all';
+    let currentSort = 'registration';
+    let showOpenOnly = false;
+    let showResultsOnly = false;
 
-// ── Load data ──
-fetch('competitions.json')
-  .then(r => r.json())
-  .then(data => {
-    allData = data.competitions || [];
-    if (data.updated_at) {
-      const d = new Date(data.updated_at);
-      document.getElementById('updated-at').textContent =
-        'Última atualização: ' + d.toLocaleString('pt-BR', { dateStyle: 'short', timeStyle: 'short' });
+    // ── Date & Status Helpers ──
+    function parseDate(dateStr) {
+      if (!dateStr) return null;
+      const parts = dateStr.split('/');
+      if (parts.length === 3) {
+        return new Date(Number(parts[2]), Number(parts[1]) - 1, Number(parts[0]));
+      }
+      return null;
     }
-    initFilters();
-    renderGrid();
-  })
-  .catch(() => {
-    document.getElementById('grid').innerHTML =
-      `<div class="message">Não foi possível carregar os dados.<br>Verifique se o arquivo <code>competitions.json</code> existe no repositório.</div>`;
-  });
-</script>
+
+    function daysUntil(dateStr) {
+      const date = parseDate(dateStr);
+      if (!date) return null;
+      const today = new Date();
+      today.setHours(0, 0, 0, 0);
+      return Math.round((date - today) / (1000 * 60 * 60 * 24));
+    }
+
+    function isCompetitionUpcoming(c) {
+      if (!c.opens_on) return false;
+      const dOpen = daysUntil(c.opens_on);
+      return dOpen !== null && dOpen > 0;
+    }
+
+    function isCompetitionClosed(c) {
+      if (isCompetitionUpcoming(c)) return false;
+      const regDate = c.registration || c.deadline;
+      const dReg = daysUntil(regDate);
+      const dSub = daysUntil(c.deadline);
+      if (dReg !== null && dReg < 0) return true;
+      if (dSub !== null && dSub < 0) return true;
+      return false;
+    }
+
+    function getStateRank(c) {
+      if (isCompetitionUpcoming(c)) return 1;
+      if (isCompetitionClosed(c)) return 2;
+      return 0;
+    }
+
+    function renderCompetitionStatusPill(c) {
+      if (isCompetitionUpcoming(c)) {
+        const dOpen = daysUntil(c.opens_on);
+        return `<span class="days-pill upcoming">Abre em ${dOpen}d</span>`;
+      }
+      if (isCompetitionClosed(c)) {
+        return `<span class="days-pill closed">Encerrado</span>`;
+      }
+      const regDate = c.registration || c.deadline;
+      const d = daysUntil(regDate);
+      if (d === null) return `<span class="days-pill ok">Em aberto</span>`;
+      if (d === 0) return `<span class="days-pill urgent">Encerra hoje</span>`;
+      if (d <= 14) return `<span class="days-pill urgent">${d}d restantes</span>`;
+      if (d <= 45) return `<span class="days-pill warn">${d}d restantes</span>`;
+      return `<span class="days-pill ok">${d}d restantes</span>`;
+    }
+
+    function esc(str) {
+      if (!str) return '';
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    // ── Theme Manager (Light default matching Payno Ice Aesthetic, optional Dark) ──
+    function initTheme() {
+      const saved = localStorage.getItem('payno_arch_theme');
+      applyTheme(saved || 'light');
+    }
+
+    function applyTheme(theme) {
+      const suns = document.querySelectorAll('.theme-sun');
+      const moons = document.querySelectorAll('.theme-moon');
+      if (theme === 'dark') {
+        document.documentElement.setAttribute('data-theme', 'dark');
+        suns.forEach(el => el.style.display = 'none');
+        moons.forEach(el => el.style.display = 'block');
+      } else {
+        document.documentElement.removeAttribute('data-theme');
+        suns.forEach(el => el.style.display = 'block');
+        moons.forEach(el => el.style.display = 'none');
+      }
+      localStorage.setItem('payno_arch_theme', theme);
+    }
+
+    function toggleTheme() {
+      const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+      applyTheme(isDark ? 'light' : 'dark');
+    }
+
+    document.getElementById('theme-btn').addEventListener('click', toggleTheme);
+    document.getElementById('mobile-theme-btn').addEventListener('click', toggleTheme);
+
+    // ── Sync Filters Across Rail, Quick Circles & Filter Pills ──
+    function syncActiveCategoryUI() {
+      document.querySelectorAll('#rail-nav .rail-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.type === activeFilter);
+      });
+      document.querySelectorAll('#quick-actions .quick-action-btn').forEach(btn => {
+        btn.classList.toggle('is-active', btn.dataset.type === activeFilter);
+      });
+
+      const types = ['all', 'archviz', 'conceito', 'estudantil', 'open'];
+      const counts = types.reduce((acc, t) => {
+        acc[t] = t === 'all' ? allData.length : allData.filter(c => c.type === t).length;
+        return acc;
+      }, {});
+
+      document.getElementById('filters').innerHTML = types.map(t => `
+        <button class="filter-pill ${t === activeFilter ? 'active' : ''}" onclick="setFilter('${t}')">
+          <span>${TYPE_LABEL[t]}</span>
+          <span class="filter-count">${counts[t]}</span>
+        </button>
+      `).join('');
+    }
+
+    function setFilter(type) {
+      activeFilter = (activeFilter === type && type !== 'all') ? 'all' : type;
+      syncActiveCategoryUI();
+      renderBentoSummary();
+      renderGrid();
+    }
+
+    // ── Bento Summary & Activity Pill Chart ──
+    function renderBentoSummary() {
+      const total = allData.length;
+      const openList = allData.filter(c => getStateRank(c) === 0);
+      const upcomingList = allData.filter(c => getStateRank(c) === 1);
+      const openCount = openList.length;
+      const upcomingCount = upcomingList.length;
+      const closedCount = total - openCount - upcomingCount;
+      const pct = total > 0 ? Math.round((openCount / total) * 100) : 0;
+
+      document.getElementById('hero-open-count').textContent = openCount;
+      document.getElementById('hero-open-label').textContent = openCount === 1 ? 'edital aberto' : 'editais abertos';
+      document.getElementById('hero-status-pill').textContent = upcomingCount > 0
+        ? `↗ ${openCount} abertos · ${upcomingCount} previstos`
+        : (openCount > 0 ? `↗ ${openCount} em inscrição` : 'Aguardando novos');
+
+      document.getElementById('hatch-fraction').textContent = `${openCount} / ${total}`;
+      document.getElementById('hatch-fill').style.width = `${Math.max(pct, 12)}%`;
+      document.getElementById('hatch-pct').textContent = `${pct}%`;
+
+      document.getElementById('kpi-total').textContent = total;
+      document.getElementById('kpi-closed').textContent = closedCount;
+
+      const resultsCount = allData.filter(c => Boolean(c.results_url)).length;
+      const resultsBtn = document.getElementById('with-results-btn');
+      resultsBtn.querySelector('span').textContent = resultsCount > 0
+        ? `Com resultados (${resultsCount})`
+        : 'Com resultados';
+
+      // Category Pill Bar Chart
+      const cats = ['archviz', 'conceito', 'estudantil', 'open'];
+      const catCounts = cats.map(t => ({
+        type: t,
+        label: TYPE_LABEL[t] === 'Aberto Geral' ? 'Aberto' : TYPE_LABEL[t],
+        count: allData.filter(c => c.type === t).length
+      }));
+      const maxCount = Math.max(...catCounts.map(x => x.count), 1);
+
+      document.getElementById('category-chart').innerHTML = catCounts.map(item => {
+        const h = Math.max(18, Math.round((item.count / maxCount) * 100));
+        const isPeak = item.count === maxCount && item.count > 0;
+        const isSelected = activeFilter === item.type;
+        return `
+          <div class="pill-bar-col ${isPeak ? 'is-peak' : ''} ${isSelected ? 'is-selected' : ''}" onclick="setFilter('${item.type}')" title="${item.label}: ${item.count} concursos">
+            <div class="pill-bar-track">
+              <div class="pill-bar-fill" style="height: ${h}%;"></div>
+            </div>
+            <span class="pill-bar-label">${item.label} (${item.count})</span>
+          </div>
+        `;
+      }).join('');
+
+      // Spotlight Card: next urgent open competition (fallback to upcoming, then recent closed)
+      const sortedByUrgency = [...allData].sort((a, b) => {
+        const ra = getStateRank(a);
+        const rb = getStateRank(b);
+        if (ra !== rb) return ra - rb;
+        if (ra === 1) {
+          return (daysUntil(a.opens_on) ?? 99999) - (daysUntil(b.opens_on) ?? 99999);
+        }
+        const da = daysUntil(a.registration || a.deadline) ?? 99999;
+        const db = daysUntil(b.registration || b.deadline) ?? 99999;
+        return ra === 2 ? (db - da) : (da - db);
+      });
+
+      const spot = sortedByUrgency[0];
+      if (spot) {
+        const spotRank = getStateRank(spot);
+        const spotReg = spot.registration || spot.deadline;
+        const days = spotRank === 1 ? daysUntil(spot.opens_on) : daysUntil(spotReg);
+        document.getElementById('spotlight-tag').textContent = spotRank === 2
+          ? 'Último Encerrado'
+          : (spotRank === 1
+            ? `Abre em ${days}d`
+            : (days !== null && days >= 0 ? `Próximo Prazo · ${days}d` : 'Edital em Destaque'));
+        document.getElementById('spotlight-title').textContent = spot.title;
+        document.getElementById('spotlight-org').textContent = `${spot.org || 'Internacional'} · ${spot.location || 'Concept'}`;
+        document.getElementById('spotlight-prize').textContent = spot.prize || 'Ver site';
+        document.getElementById('spotlight-deadline').textContent = spotRank === 1
+          ? `Abertura: ${spot.opens_on} · Entrega: ${spot.deadline || '—'}`
+          : `Inscrição: ${spotReg || '—'} · Entrega: ${spot.deadline || '—'}`;
+        document.getElementById('spotlight-cta').href = spot.url || '#';
+        document.getElementById('spotlight-expand-btn').onclick = () => openDetailModal(allData.indexOf(spot));
+      }
+    }
+
+    // ── Render Main Grid ──
+    function renderGrid() {
+      const searchInput = document.getElementById('search');
+      const q = (searchInput.value || '').trim().toLowerCase();
+      document.getElementById('search-clear').style.display = q ? 'flex' : 'none';
+
+      let filtered = allData.filter(c => {
+        const matchType = activeFilter === 'all' || c.type === activeFilter;
+        const searchable = [c.title, c.org, c.location, c.desc, c.source].join(' ').toLowerCase();
+        const matchQuery = !q || searchable.includes(q);
+        const matchOpen = !showOpenOnly || getStateRank(c) === 0;
+        const matchResults = !showResultsOnly || Boolean(c.results_url);
+        return matchType && matchQuery && matchOpen && matchResults;
+      });
+
+      // Sort: open (0) first, upcoming (1) second, closed (2) last
+      filtered.sort((a, b) => {
+        const ra = getStateRank(a);
+        const rb = getStateRank(b);
+        if (ra !== rb) return ra - rb;
+
+        if (ra === 1 && currentSort !== 'title') {
+          return (daysUntil(a.opens_on) ?? 99999) - (daysUntil(b.opens_on) ?? 99999);
+        }
+
+        if (currentSort === 'registration') {
+          const da = daysUntil(a.registration || a.deadline) ?? 99999;
+          const db = daysUntil(b.registration || b.deadline) ?? 99999;
+          return ra === 0 ? (da - db) : (db - da);
+        } else if (currentSort === 'deadline') {
+          const da = daysUntil(a.deadline) ?? 99999;
+          const db = daysUntil(b.deadline) ?? 99999;
+          return ra === 0 ? (da - db) : (db - da);
+        } else if (currentSort === 'title') {
+          return (a.title || '').localeCompare(b.title || '', 'pt-BR');
+        }
+        return 0;
+      });
+
+      const openInView = filtered.filter(c => getStateRank(c) === 0).length;
+      const upcomingInView = filtered.filter(c => getStateRank(c) === 1).length;
+      document.getElementById('stats').innerHTML = `
+        <span class="stat-pill"><strong>${filtered.length}</strong> exibidos</span>
+        <span class="stat-pill"><strong>${openInView}</strong> abertos</span>
+        ${upcomingInView > 0 ? `<span class="stat-pill"><strong>${upcomingInView}</strong> previstos</span>` : ''}
+      `;
+
+      const grid = document.getElementById('grid');
+      if (!filtered.length) {
+        grid.innerHTML = `
+          <div class="message-container">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" style="color: var(--text-tertiary);">
+              <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
+            </svg>
+            <span class="empty-title">Nenhum concurso encontrado</span>
+            <span class="empty-subtitle">Ajuste os termos da busca, mude a categoria ou desative o filtro "Somente abertos".</span>
+          </div>
+        `;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(c => {
+        const rank = getStateRank(c);
+        const isUpcoming = rank === 1;
+        const isClosed = rank === 2;
+
+        return `
+          <article class="card ${isClosed ? 'card-closed' : (isUpcoming ? 'card-upcoming' : '')}" onclick="openDetailModal(${allData.indexOf(c)})">
+            <div>
+              <div class="card-top">
+                <div class="card-identity">
+                  <div class="card-icon-circle">
+                    ${CATEGORY_ICONS[c.type] || CATEGORY_ICONS.open}
+                  </div>
+                  <div class="card-title-block">
+                    <h3 class="card-title">${esc(c.title)}</h3>
+                    <div class="card-org-row">
+                      <span>${esc(c.org || 'Internacional')}</span>
+                      <span class="dot-sep"></span>
+                      <span>${esc(c.location || 'Concept')}</span>
+                    </div>
+                  </div>
+                </div>
+                <span class="card-arrow-btn" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M7 17 17 7"/><path d="M7 7h10v10"/>
+                  </svg>
+                </span>
+              </div>
+
+              <div class="card-badges-row">
+                <span class="badge ${isClosed ? 'badge-closed' : (TYPE_CLASS[c.type] || 'badge-open')}">
+                  ${isClosed ? 'Encerrado' : (isUpcoming ? `Previsto · ${TYPE_LABEL[c.type] || c.type}` : (TYPE_LABEL[c.type] || c.type))}
+                </span>
+                ${renderCompetitionStatusPill(c)}
+              </div>
+
+              <p class="card-desc">${esc(c.desc)}</p>
+            </div>
+
+            <div>
+              <div class="card-ledger">
+                ${isUpcoming && c.opens_on ? `
+                  <div class="ledger-row">
+                    <span class="ledger-label">
+                      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                      Abertura prevista
+                    </span>
+                    <span class="ledger-val">${c.opens_on}</span>
+                  </div>
+                ` : ''}
+                <div class="ledger-row">
+                  <span class="ledger-label">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                    Inscrição até
+                  </span>
+                  <span class="ledger-val">${c.registration || c.deadline || '—'}</span>
+                </div>
+                <div class="ledger-row">
+                  <span class="ledger-label">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+                    Submissão final
+                  </span>
+                  <span class="ledger-val">${c.deadline || '—'}</span>
+                </div>
+                <div class="ledger-row">
+                  <span class="ledger-label">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+                    Premiação
+                  </span>
+                  <span class="ledger-prize">${esc(c.prize || 'A conferir')}</span>
+                </div>
+              </div>
+
+              <div class="card-footer">
+                <span class="source-tag">Via ${esc(c.source || 'Curadoria')}</span>
+                <div class="card-footer-actions">
+                  ${c.results_url ? `
+                    <a class="results-link" href="${esc(c.results_url)}" target="_blank" rel="noopener" onclick="event.stopPropagation();" title="Abrir página com projetos premiados">
+                      <span class="results-dot"></span>
+                      <span>Ver premiados</span>
+                      <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+                    </a>
+                  ` : ''}
+                  <a class="card-cta-link" href="${esc(c.url)}" target="_blank" rel="noopener" onclick="event.stopPropagation();">
+                    <span>${isClosed ? (c.results_url ? 'Edital' : 'Ver detalhes') : (isUpcoming ? 'Acompanhar' : 'Inscrever-se')}</span>
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    // ── Modal Sheet Logic ──
+    const modalBackdrop = document.getElementById('modal-backdrop');
+    const sheetCloseBtn = document.getElementById('sheet-close');
+
+    function openDetailModal(index) {
+      const c = allData[index];
+      if (!c) return;
+      const rank = getStateRank(c);
+      const isUpcoming = rank === 1;
+      const isClosed = rank === 2;
+
+      const badge = document.getElementById('sheet-badge');
+      badge.textContent = isClosed ? 'Encerrado' : (isUpcoming ? `Previsto · ${TYPE_LABEL[c.type] || c.type}` : (TYPE_LABEL[c.type] || c.type));
+      badge.className = `badge ${isClosed ? 'badge-closed' : (TYPE_CLASS[c.type] || 'badge-open')}`;
+
+      const daysWrap = document.getElementById('sheet-days-pill');
+      daysWrap.outerHTML = renderCompetitionStatusPill(c).replace('class="days-pill', 'id="sheet-days-pill" class="days-pill');
+
+      document.getElementById('sheet-title').textContent = c.title;
+      document.getElementById('sheet-org').textContent = `${c.org || 'Internacional'} · ${c.location || 'Concept'}`;
+      document.getElementById('sheet-registration').textContent = c.opens_on && isUpcoming
+        ? `Abre ${c.opens_on} (até ${c.registration || c.deadline || '—'})`
+        : (c.registration || c.deadline || 'A definir');
+      document.getElementById('sheet-deadline').textContent = c.deadline || 'A definir';
+      document.getElementById('sheet-prize').textContent = c.prize || 'A conferir no edital';
+      document.getElementById('sheet-location').textContent = `${c.lang || 'English'} · ${c.location || 'Global'}`;
+      document.getElementById('sheet-desc').textContent = c.desc || 'Sem descrição adicional disponível.';
+
+      const sheetLink = document.getElementById('sheet-link');
+      sheetLink.href = c.url || '#';
+
+      const sheetResultsLink = document.getElementById('sheet-results-link');
+      if (c.results_url) {
+        sheetResultsLink.href = c.results_url;
+        sheetResultsLink.style.display = 'flex';
+        sheetLink.classList.add('secondary-outline');
+      } else {
+        sheetResultsLink.style.display = 'none';
+        sheetLink.classList.remove('secondary-outline');
+      }
+
+      modalBackdrop.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeDetailModal() {
+      modalBackdrop.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+
+    sheetCloseBtn.addEventListener('click', closeDetailModal);
+    modalBackdrop.addEventListener('click', (e) => {
+      if (e.target === modalBackdrop) closeDetailModal();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && modalBackdrop.classList.contains('open')) closeDetailModal();
+    });
+
+    // ── Event Listeners ──
+    const searchInput = document.getElementById('search');
+    searchInput.addEventListener('input', renderGrid);
+
+    document.getElementById('search-clear').addEventListener('click', () => {
+      searchInput.value = '';
+      searchInput.focus();
+      renderGrid();
+    });
+
+    document.getElementById('sort-select').addEventListener('change', (e) => {
+      currentSort = e.target.value;
+      renderGrid();
+    });
+
+    const openOnlyBtn = document.getElementById('open-only-btn');
+    const withResultsBtn = document.getElementById('with-results-btn');
+
+    openOnlyBtn.addEventListener('click', () => {
+      showOpenOnly = !showOpenOnly;
+      if (showOpenOnly) {
+        showResultsOnly = false;
+        withResultsBtn.classList.remove('active-toggle');
+      }
+      openOnlyBtn.classList.toggle('active-toggle', showOpenOnly);
+      renderGrid();
+    });
+
+    withResultsBtn.addEventListener('click', () => {
+      showResultsOnly = !showResultsOnly;
+      if (showResultsOnly) {
+        showOpenOnly = false;
+        openOnlyBtn.classList.remove('active-toggle');
+      }
+      withResultsBtn.classList.toggle('active-toggle', showResultsOnly);
+      renderGrid();
+    });
+
+    // ── Data Loader (local first, GitHub Pages fallback for file://) ──
+    async function loadCompetitions() {
+      try {
+        let res;
+        const cacheBust = Date.now();
+        try {
+          res = await fetch(`competitions.json?v=${cacheBust}`, { cache: 'no-store' });
+          if (!res.ok) throw new Error('Local fetch failed');
+        } catch (localErr) {
+          res = await fetch(`https://marcoscgart.github.io/arch-competitions/competitions.json?v=${cacheBust}`, { cache: 'no-store' });
+        }
+
+        const data = await res.json();
+        allData = data.competitions || [];
+
+        if (data.updated_at) {
+          const d = new Date(data.updated_at);
+          document.getElementById('updated-at').textContent =
+            'Atualizado em ' + d.toLocaleDateString('pt-BR', { day: '2-digit', month: 'short', year: 'numeric' }) +
+            ' às ' + d.toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' });
+        } else {
+          document.getElementById('updated-at').textContent = 'Base atualizada';
+        }
+
+        syncActiveCategoryUI();
+        renderBentoSummary();
+        renderGrid();
+      } catch (err) {
+        document.getElementById('grid').innerHTML = `
+          <div class="message-container">
+            <span class="empty-title">Não foi possível carregar os concursos</span>
+            <span class="empty-subtitle">Verifique se o arquivo <code>competitions.json</code> está presente no diretório ou acesse via servidor local.</span>
+          </div>
+        `;
+      }
+    }
+
+    initTheme();
+    loadCompetitions();
+  </script>
 </body>
 </html>
