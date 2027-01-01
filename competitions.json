@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T15:56:55Z",
-  "count": 77,
+  "updated_at": "2027-01-01T16:19:05Z",
+  "count": 79,
   "competitions": [
     {
       "title": "Architectural Visualization Award #3",
@@ -602,7 +602,8 @@
       "lang": "English",
       "url": "https://competitions.archi/competition/house-of-the-future/",
       "desc": "As Saudi Arabia continues its remarkable transformation, The House of the Future competition invites architects, designers, and visionaries from around the world to imagine the next generation of Saudi homes. Participant",
-      "source": "competitions.archi"
+      "source": "competitions.archi",
+      "results_url": "https://www.architecturecompetitions.com/houseofthefuture"
     },
     {
       "title": "Art Book Publication: A New Perspective",
@@ -1005,6 +1006,32 @@
       "lang": "English",
       "url": "https://competitions.archi/competition/mediterranean-layers-competition/",
       "desc": "Terraviva launches MEDITERRANEAN LAYERS, a new international architecture competition that invites participants to imagine a greener way of living in Livorno through the design of sustainable homes and a new public park…",
+      "source": "competitions.archi"
+    },
+    {
+      "title": "BRUGNERA FUTURA Competition",
+      "org": "competitions.archi",
+      "type": "conceito",
+      "deadline": "26/03/2027",
+      "registration": "26/03/2027",
+      "prize": "30.000 €",
+      "location": "Italy",
+      "lang": "English",
+      "url": "https://competitions.archi/competition/brugnera-futura-competition/",
+      "desc": "Terraviva launches BRUGNERA FUTURA, a new international competition structured in 2 Phases that challenges participants to transform a former industrial site into a vibrant new urban district shaped by architecture, land",
+      "source": "competitions.archi"
+    },
+    {
+      "title": "Signal. FDC DesignTech Competition 2027",
+      "org": "competitions.archi",
+      "type": "open",
+      "deadline": "31/03/2027",
+      "registration": "31/01/2027",
+      "prize": "$5,000",
+      "location": "Africa",
+      "lang": "English",
+      "url": "https://competitions.archi/competition/signal-fdc-designtech-competition-2027/",
+      "desc": "A continent is rewriting its own code. Every day, Africans pay, learn, trade, organise and create through networks that didn’t exist a generation ago. The youngest continent on Earth is going digital, on its own terms an",
       "source": "competitions.archi"
     }
   ]
